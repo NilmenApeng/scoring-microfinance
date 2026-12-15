@@ -1,0 +1,75 @@
+@startuml classes
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam classAttributeIconSize 0
+hide empty members
+package "scoring" {
+  class Utilisateur {
+    identifiant : str
+    role : str
+    peut(droit : str) : bool
+  }
+  class DonneesBrutes {
+    mois_observes : int
+    mois_avec_entrees : int
+    mois_avec_epargne : int
+    echeances_total : int
+    echeances_en_retard : int
+    revenu_mensuel : float
+    charges_mensuelles : float
+  }
+  class ResultatCalcul {
+    indicateurs : dict
+    manquants : list
+    erreurs : list
+    avertissements : list
+    complet : bool
+  }
+  class ModeleLogistique {
+    version : str
+    variables : list
+    moyennes, ecarts_types : dict
+    coefficients : dict
+    constante : float
+    bornes : dict
+    {static} charger(chemin) : ModeleLogistique
+    probabilite(indicateurs) : float
+    scorer(indicateurs) : Score
+  }
+  class Score {
+    probabilite : float
+    classe : str
+    recommandation : str
+    version_modele : str
+    avertissements : list
+  }
+  class Facteur {
+    variable : str
+    valeur : float
+    contribution : float
+    sens : str
+  }
+  interface Depot {
+    ajouter(table, ligne) : dict
+    lister(table, **filtres) : list
+  }
+  class DepotSupabase
+  class DepotSQLite
+  class "service" as Service <<module>> {
+    evaluer_demande(...) : dict
+    enregistrer_decision(...) : dict
+    journaliser(...)
+    vue_dossiers(depot) : DataFrame
+  }
+}
+DonneesBrutes ..> ResultatCalcul : calculer_indicateurs()
+ModeleLogistique ..> Score : produit
+Score "1" *-- "3..4" Facteur
+Depot <|.. DepotSupabase
+Depot <|.. DepotSQLite
+Service ..> Depot
+Service ..> ModeleLogistique : modèle complet\net « nouveau client »
+Service ..> Utilisateur : contrôle des droits
+Service ..> DonneesBrutes
+@enduml

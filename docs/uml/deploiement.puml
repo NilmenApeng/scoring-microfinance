@@ -1,0 +1,36 @@
+@startuml deploiement
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+node "Poste de l'agent\nou du comité" as P {
+  artifact "Navigateur web" as N
+}
+cloud "Streamlit Community Cloud" as SC {
+  node "Application Python 3.12" as APP {
+    component "app.py + vues/\n(interface)" as UI
+    component "scoring.service\n(parcours métier)" as SVC
+    component "scoring.features\n(indicateurs, contrôles)" as FEAT
+    component "scoring.modele\n(score expliqué)" as MOD
+    component "scoring.auth\n(rôles, PBKDF2)" as AUTH
+    artifact "modele_production.json\nmodele_nouveau_client.json" as JSON
+    artifact "Secrets\n(clé service_role, comptes)" as SEC
+  }
+}
+cloud "Supabase" as SB {
+  database "PostgreSQL\n(RLS activé)" as PG
+}
+node "GitHub" as GH {
+  artifact "Dépôt Git\n(code, modèles versionnés)" as REPO
+  component "GitHub Actions\n(pytest)" as CI
+}
+N --> UI : HTTPS
+UI --> AUTH
+UI --> SVC
+SVC --> FEAT
+SVC --> MOD
+MOD --> JSON
+SVC --> PG : HTTPS (API REST,\nclé service_role)
+SEC ..> SVC
+REPO --> APP : déploiement\nà chaque push
+REPO --> CI
+@enduml
