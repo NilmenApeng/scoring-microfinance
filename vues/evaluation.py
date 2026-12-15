@@ -1,5 +1,6 @@
 import streamlit as st
 
+from scoring import VILLES
 from scoring.features import DonneesBrutes
 from scoring.service import evaluer_demande
 from vues.commun import CLASSES_COULEURS, depot, exiger, graphique_facteurs, modele
@@ -21,12 +22,14 @@ def nombre(label: str, aide: str, entier: bool = True, maxi=None):
 
 with st.form("evaluation", clear_on_submit=False):
     st.subheader("Demande")
-    c1, c2, c3 = st.columns(3)
+    c1, c2, c3, c4 = st.columns(4)
     id_client = c1.text_input("Identifiant pseudonymisé du client *",
                               help="Code interne (ex. CLI-00123). Jamais le nom ni le téléphone.")
-    zone = c2.selectbox("Zone", ["urbaine", "rurale"],
-                        help="Non utilisée par le modèle : sert uniquement à l'audit d'équité.")
-    objet = c3.text_input("Objet du crédit", placeholder="Fonds de roulement, équipement…")
+    ville = c2.selectbox("Localité", [*VILLES, "Autre"],
+                         help="Non utilisée par le modèle : sert au suivi et à l'audit d'équité.")
+    zone_choisie = c3.selectbox("Zone (si « Autre »)", ["urbaine", "rurale"],
+                                help="Pour une localité de la liste, la zone est déduite.")
+    objet = c4.text_input("Objet du crédit", placeholder="Fonds de roulement, équipement…")
     c1, c2 = st.columns(2)
     montant = c1.number_input("Montant demandé (FCFA) *", min_value=1000, value=250_000, step=10_000)
     duree = c2.number_input("Durée (mois) *", min_value=1, max_value=60, value=12)
@@ -55,7 +58,9 @@ if envoye:
     brutes = DonneesBrutes(mois_obs, mois_entrees, mois_epargne, ech_total, ech_retard,
                            revenu, charges)
     try:
-        ev = evaluer_demande(depot(), modele(), u, id_client, zone, montant, duree, objet, brutes)
+        zone = VILLES.get(ville, zone_choisie)
+        ev = evaluer_demande(depot(), modele(), u, id_client, zone, montant, duree, objet, brutes,
+                             ville=None if ville == "Autre" else ville)
     except ValueError as e:
         st.error(str(e))
         st.stop()

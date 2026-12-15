@@ -31,6 +31,7 @@ def evaluer_demande(
     duree_mois: int,
     objet: str,
     brutes: DonneesBrutes,
+    ville: str | None = None,
 ) -> dict[str, Any]:
     if not u.peut("evaluation"):
         raise AccesRefuse("Ce rôle ne peut pas créer d'évaluation.")
@@ -39,7 +40,7 @@ def evaluer_demande(
         raise ValueError("L'identifiant pseudonymisé du client est obligatoire.")
 
     if not depot.lister("clients", id_client=id_client):
-        depot.ajouter("clients", {"id_client": id_client, "zone": zone})
+        depot.ajouter("clients", {"id_client": id_client, "zone": zone, "ville": ville})
     demande = depot.ajouter("demandes", {
         "id_client": id_client, "montant": montant, "duree_mois": duree_mois,
         "objet": objet, "agent": u.identifiant,
@@ -99,7 +100,7 @@ def vue_dossiers(depot: Depot) -> pd.DataFrame:
         return ev
     dem = pd.DataFrame(depot.lister("demandes")).rename(columns={"cree_le": "demande_le",
                                                                  "agent": "agent_demande"})
-    cli = pd.DataFrame(depot.lister("clients"))[["id_client", "zone"]]
+    cli = pd.DataFrame(depot.lister("clients")).reindex(columns=["id_client", "zone", "ville"])
     dec = pd.DataFrame(depot.lister("decisions"))
     df = ev.merge(dem, on="id_demande", how="left").merge(cli, on="id_client", how="left")
     if not dec.empty:

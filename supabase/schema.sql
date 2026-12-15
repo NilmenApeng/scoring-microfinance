@@ -8,8 +8,12 @@ create extension if not exists pgcrypto;
 create table if not exists clients (
     id_client   text primary key,              -- identifiant pseudonymisé (jamais le nom)
     zone        text check (zone in ('urbaine', 'rurale')),
+    ville       text,
     cree_le     timestamptz not null default now()
 );
+
+-- Pour une base créée avant l'ajout de la colonne :
+alter table clients add column if not exists ville text;
 
 create table if not exists demandes (
     id_demande  uuid primary key default gen_random_uuid(),

@@ -70,6 +70,18 @@ else:
     st.dataframe(audit.style.format({"Proba. moyenne": "{:.1%}", "Avis favorables": "{:.0%}"}),
                  width="stretch")
 
+st.subheader("Par localité")
+par_ville = (scores.assign(ville=scores["ville"].fillna("Non précisée"),
+                           favorable=scores["recommandation"] == "Avis favorable")
+             .groupby(["ville", "zone"]).agg(Dossiers=("id_evaluation", "size"),
+                                             **{"Proba. moyenne": ("probabilite", "mean"),
+                                                "Avis favorables": ("favorable", "mean")})
+             .sort_values("Dossiers", ascending=False))
+if not par_ville.empty:
+    st.dataframe(par_ville.style.format({"Proba. moyenne": "{:.1%}", "Avis favorables": "{:.0%}"}),
+                 width="stretch")
+    st.caption("Sur de petits effectifs, les écarts entre localités ne sont pas interprétables.")
+
 st.subheader("Évaluations par jour")
 par_jour = df.groupby(df["cree_le"].dt.tz_convert(None).dt.date).size()
 fig = go.Figure(go.Bar(x=[d.strftime("%d/%m/%Y") for d in par_jour.index], y=par_jour.values, marker_color=BLEU, width=0.5,
