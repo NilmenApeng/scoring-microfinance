@@ -1,0 +1,27 @@
+@startuml processus_octroi
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+|Client|
+start
+:Dépose une demande\n(montant, durée, objet);
+|Agent de crédit|
+:Recueille les données\n(activité, flux Mobile Money,\népargne, dettes en cours);
+:Vérifie la cohérence\net la provenance;
+|Plateforme|
+:Calcule les indicateurs;
+if (Données complètes ?) then (oui)
+  :Score, classe de risque\net facteurs explicatifs;
+else (non)
+  :Oriente en examen manuel\n(motif affiché);
+endif
+|Agent de crédit|
+:Complète l'analyse\n(visite, entretien);
+:Transmet le dossier\net sa recommandation;
+|Comité de crédit|
+:Examine le dossier;
+:Décide et motive\n(accord, refus, complément);
+|Client|
+:Reçoit la réponse;
+stop
+@enduml
