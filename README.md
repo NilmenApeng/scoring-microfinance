@@ -61,6 +61,8 @@ streamlit run app.py
 Sans fichier de secrets, l'app fonctionne en **mode démo** : base SQLite locale (`data/local.db`)
 et comptes `demo-agent`, `demo-comite`, `demo-admin` (mot de passe `demo`).
 
+Pour remplir la base avec des dossiers de démonstration, voir `seed/README.md`.
+
 ## Déploiement : Supabase + Streamlit Community Cloud
 
 1. **Supabase** : créez un projet, puis *SQL Editor* > collez `supabase/schema.sql` > *Run*.
