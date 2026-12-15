@@ -1,0 +1,60 @@
+# Données fictives de démonstration
+
+Tout ce dossier sert à **peupler la base de démo**. Les données sont entièrement fictives : aucun nom,
+téléphone ni adresse, seulement des identifiants `DEMO-0001`… et des montants en FCFA tirés au hasard.
+L'entraînement du modèle n'utilise pas ces fichiers (il a ses propres données simulées dans `scoring/simulation.py`).
+
+## Contenu
+
+| Fichier | Rôle |
+|---|---|
+| `generer_donnees_demo.py` | Tire 120 clients et environ 200 demandes (graine fixe 2026, reproductible). |
+| `donnees_demo.json` | Résultat de la génération, prêt à charger. |
+| `peupler_base.py` | Charge le JSON en passant par `scoring.service` (score, facteurs, journal, décisions). |
+
+## Ce que contiennent les données
+
+- **Clients** : 62 % en zone urbaine, 38 % en zone rurale.
+- **Profils** : bons payeurs (38 %), intermédiaires (38 %), risqués (17 %), dossiers atypiques (7 %).
+  Avec le modèle actuel, on obtient environ A 39 %, B 16 %, C 16 %, D 5 %, E 23 % des dossiers scorés.
+- **Dossiers atypiques**, qui partent en examen manuel : premier crédit sans historique,
+  retards supérieurs aux échéances, revenu non renseigné.
+- **Demandes** : 75 000 à 2 200 000 FCFA, sur 3 à 24 mois. Objets : commerce, maquis, couture,
+  moto-taxi, vivrier, campagne cacao/anacarde, élevage, attiéké, menuiserie.
+- **Dates** : réparties sur les 6 derniers mois **avant le jour du chargement**, pour que le tableau de bord
+  soit alimenté. Les dossiers de moins de 5 jours restent sans décision.
+- **Décisions** : environ 85 % des autres dossiers, par le comité fictif `comite-1`, avec un motif rédigé
+  et cohérent avec la classe (A/B surtout accordés, D/E surtout refusés, examen manuel surtout « complément »).
+- **Auteurs fictifs** : agents `agent-koffi`, `agent-aya`, `agent-moussa`. Ce ne sont que des libellés :
+  ils n'ont pas besoin d'exister dans les secrets.
+
+## Utilisation
+
+Depuis la racine du dépôt, après `pip install -r requirements.txt` :
+
+```bash
+python seed/peupler_base.py                 # base locale data/local.db
+python seed/peupler_base.py --supabase      # Supabase (voir ci-dessous)
+```
+
+Pour Supabase, le script lit `SUPABASE_URL` et `SUPABASE_SERVICE_ROLE_KEY`, sinon la section `[supabase]`
+de `.streamlit/secrets.toml`. Le schéma `supabase/schema.sql` doit déjà être appliqué.
+
+Options : `--sans-decisions`, `--forcer` (charger même si des clients `DEMO-` existent), `--donnees autre.json`.
+Pour un autre tirage : `python seed/generer_donnees_demo.py --graine 7 --clients 200`.
+
+## Repartir de zéro
+
+- **SQLite** : supprimer `data/local.db`.
+- **Supabase** (éditeur SQL), supprime uniquement les données de démo :
+
+```sql
+delete from decisions where id_evaluation in (
+  select e.id_evaluation from evaluations e join demandes d using (id_demande)
+  where d.id_client like 'DEMO-%');
+delete from evaluations where id_demande in (
+  select id_demande from demandes where id_client like 'DEMO-%');
+delete from demandes where id_client like 'DEMO-%';
+delete from clients where id_client like 'DEMO-%';
+delete from journal where utilisateur in ('agent-koffi', 'agent-aya', 'agent-moussa', 'comite-1');
+```
