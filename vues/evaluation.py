@@ -81,7 +81,13 @@ if envoye:
             f"<span style='color:{couleur}'>■</span> {ev['classe']}</div>",
             unsafe_allow_html=True,
         )
-        c3.metric("Recommandation de l'outil", ev["recommandation"])
+        # Texte libre plutôt que st.metric, qui tronque les valeurs longues (« Examen approf… »).
+        c3.markdown(
+            "<div style='font-size:0.9rem'>Recommandation de l'outil</div>"
+            f"<div style='font-size:1.6rem;font-weight:600;line-height:1.25;"
+            f"white-space:normal'>{ev['recommandation']}</div>",
+            unsafe_allow_html=True,
+        )
 
         st.subheader("Facteurs principaux")
         st.plotly_chart(graphique_facteurs(ev["facteurs"]), width="stretch")
