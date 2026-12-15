@@ -145,6 +145,21 @@ def peupler(depot: Depot, donnees: dict, graine: int = 2026,
     return bilan
 
 
+def charger_si_vide(depot: Depot, chemin: Path = DONNEES_PAR_DEFAUT) -> int:
+    """Charge les données de démo dans une base SQLite encore vide.
+
+    Appelée au démarrage de l'app : sans elle, la base locale (et celle de Streamlit
+    Cloud, effacée à chaque redémarrage) serait vide. Ne touche jamais à Supabase ni à
+    une base qui contient déjà des évaluations. Renvoie le nombre de demandes chargées.
+    """
+    if not isinstance(depot, DepotSQLite) or not chemin.exists():
+        return 0
+    if depot.lister("evaluations") or depot.lister("clients"):
+        return 0
+    donnees = json.loads(chemin.read_text(encoding="utf-8"))
+    return peupler(depot, donnees, donnees["meta"]["graine"])["demandes"]
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description="Peuple la base avec les données de démo.")
     p.add_argument("--donnees", type=Path, default=DONNEES_PAR_DEFAUT)

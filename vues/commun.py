@@ -8,6 +8,7 @@ import streamlit as st
 from scoring.auth import Utilisateur
 from scoring.modele import ModeleLogistique
 from scoring.stockage import Depot, creer_depot
+from seed.peupler_base import charger_si_vide
 
 # Palette (pôles divergents bleu/rouge, rampe bleue séquentielle).
 BLEU, ROUGE, GRIS = "#257de0", "#ec4647", "#666666"
@@ -25,7 +26,10 @@ def lire_secrets():
 
 @st.cache_resource
 def depot() -> Depot:
-    return creer_depot(lire_secrets())
+    d = creer_depot(lire_secrets())
+    # Base locale vide : on la remplit avec les données fictives de démonstration.
+    charger_si_vide(d)
+    return d
 
 
 @st.cache_resource

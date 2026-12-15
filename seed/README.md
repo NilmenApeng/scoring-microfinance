@@ -32,7 +32,11 @@ L'entraînement du modèle n'utilise pas ces fichiers (il a ses propres données
 
 ## Utilisation
 
-Depuis la racine du dépôt, après `pip install -r requirements.txt` :
+**En local et sur Streamlit Cloud sans Supabase, rien à faire** : au démarrage, l'app remplit
+automatiquement la base SQLite si elle est vide (`charger_si_vide` dans `peupler_base.py`).
+Une base qui contient déjà des données, ou une base Supabase, n'est jamais modifiée automatiquement.
+
+Chargement manuel, depuis la racine du dépôt, après `pip install -r requirements.txt` :
 
 ```bash
 python seed/peupler_base.py                 # base locale data/local.db
@@ -47,7 +51,8 @@ Pour un autre tirage : `python seed/generer_donnees_demo.py --graine 7 --clients
 
 ## Repartir de zéro
 
-- **SQLite** : supprimer `data/local.db`.
+- **SQLite** : arrêter l'app, supprimer `data/local.db` (Windows : `del data\local.db`) et relancer :
+  les données de démo sont rechargées toutes seules.
 - **Supabase** (éditeur SQL), supprime uniquement les données de démo :
 
 ```sql

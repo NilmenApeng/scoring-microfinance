@@ -34,3 +34,12 @@ def test_peuplement_sqlite():
     assert vue["cree_le"].nunique() > 1  # dates étalées, pas toutes « maintenant »
     assert vue["decision"].notna().any()
     assert vue["ville"].notna().all()
+
+
+def test_chargement_auto_uniquement_si_base_vide():
+    from peupler_base import charger_si_vide
+
+    depot = DepotSQLite(":memory:")
+    assert charger_si_vide(depot) == 208
+    assert charger_si_vide(depot) == 0  # déjà remplie : rien n'est ajouté
+    assert len(depot.lister("demandes")) == 208
