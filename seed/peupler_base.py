@@ -124,7 +124,7 @@ def peupler(depot: Depot, donnees: dict, graine: int = 2026,
         ev = evaluer_demande(
             d, modele, Utilisateur(dem["agent"], "agent"),
             dem["id_client"], dem["zone"], dem["montant"], dem["duree_mois"], dem["objet"],
-            DonneesBrutes(**dem["donnees_brutes"]),
+            DonneesBrutes(**dem["donnees_brutes"]), ville=dem.get("ville"),
         )
         bilan["demandes"] += 1
         bilan["statuts"][ev["statut"]] += 1

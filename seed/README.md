@@ -8,18 +8,20 @@ L'entraînement du modèle n'utilise pas ces fichiers (il a ses propres données
 
 | Fichier | Rôle |
 |---|---|
-| `generer_donnees_demo.py` | Tire 120 clients et environ 200 demandes (graine fixe 2026, reproductible). |
+| `generer_donnees_demo.py` | Tire 120 clients et 208 demandes (graine fixe 2026, reproductible). |
 | `donnees_demo.json` | Résultat de la génération, prêt à charger. |
 | `peupler_base.py` | Charge le JSON en passant par `scoring.service` (score, facteurs, journal, décisions). |
 
 ## Ce que contiennent les données
 
-- **Clients** : 62 % en zone urbaine, 38 % en zone rurale.
+- **Clients** : 72 en zone urbaine, 48 en zone rurale, répartis sur les 17 localités de `scoring.VILLES`
+  (zone toujours cohérente avec la ville). Abidjan pèse le plus en ville ; côté rural, la boucle du cacao
+  (Soubré, Méagui, Divo, Duékoué, Issia) et le nord (Ferkessédougou, Boundiali, Katiola).
 - **Profils** : bons payeurs (38 %), intermédiaires (38 %), risqués (17 %), dossiers atypiques (7 %).
-  Avec le modèle actuel, on obtient environ A 39 %, B 16 %, C 16 %, D 5 %, E 23 % des dossiers scorés.
+  Avec le modèle actuel, les 195 dossiers scorés se répartissent en A 84, B 37, C 38, D 7, E 29.
 - **Dossiers atypiques**, qui partent en examen manuel : premier crédit sans historique,
   retards supérieurs aux échéances, revenu non renseigné.
-- **Demandes** : 75 000 à 2 200 000 FCFA, sur 3 à 24 mois. Objets : commerce, maquis, couture,
+- **Demandes** : 100 000 à 2 325 000 FCFA, sur 3 à 24 mois. Objets : commerce, maquis, couture,
   moto-taxi, vivrier, campagne cacao/anacarde, élevage, attiéké, menuiserie.
 - **Dates** : réparties sur les 6 derniers mois **avant le jour du chargement**, pour que le tableau de bord
   soit alimenté. Les dossiers de moins de 5 jours restent sans décision.
@@ -41,7 +43,7 @@ Pour Supabase, le script lit `SUPABASE_URL` et `SUPABASE_SERVICE_ROLE_KEY`, sino
 de `.streamlit/secrets.toml`. Le schéma `supabase/schema.sql` doit déjà être appliqué.
 
 Options : `--sans-decisions`, `--forcer` (charger même si des clients `DEMO-` existent), `--donnees autre.json`.
-Pour un autre tirage : `python seed/generer_donnees_demo.py --graine 7 --clients 200`.
+Pour un autre tirage : `python seed/generer_donnees_demo.py --graine 7 --clients 150 --demandes 260`.
 
 ## Repartir de zéro
 
