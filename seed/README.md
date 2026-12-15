@@ -18,9 +18,10 @@ L'entraînement du modèle n'utilise pas ces fichiers (il a ses propres données
   (zone toujours cohérente avec la ville). Abidjan pèse le plus en ville ; côté rural, la boucle du cacao
   (Soubré, Méagui, Divo, Duékoué, Issia) et le nord (Ferkessédougou, Boundiali, Katiola).
 - **Profils** : bons payeurs (38 %), intermédiaires (38 %), risqués (17 %), dossiers atypiques (7 %).
-  Avec le modèle actuel, les 195 dossiers scorés se répartissent en A 84, B 37, C 38, D 7, E 29.
-- **Dossiers atypiques**, qui partent en examen manuel : premier crédit sans historique,
-  retards supérieurs aux échéances, revenu non renseigné.
+  Avec les modèles actuels, les 200 dossiers scorés se répartissent en A 89, B 37, C 38, D 7, E 29.
+- **Dossiers atypiques** : premier crédit sans historique (scoré par le modèle « nouveau client »),
+  et deux cas qui partent en examen manuel (8 dossiers) : retards supérieurs aux échéances,
+  revenu non renseigné.
 - **Demandes** : 100 000 à 2 325 000 FCFA, sur 3 à 24 mois. Objets : commerce, maquis, couture,
   moto-taxi, vivrier, campagne cacao/anacarde, élevage, attiéké, menuiserie.
 - **Dates** : réparties sur les 6 derniers mois **avant le jour du chargement**, pour que le tableau de bord

@@ -6,7 +6,7 @@ import streamlit as st
 
 from scoring import LIBELLES
 from scoring.modele import CHEMIN_MODELE, CLASSES
-from vues.commun import exiger, modele
+from vues.commun import exiger, modele, modele_nouveau_client
 
 exiger("modele")
 st.title("Fiche du modèle")
@@ -28,6 +28,16 @@ st.dataframe(pd.DataFrame({
     "Coefficient": [round(c, 3) for c in m.coefficients.values()],
     "Rapport de cotes": [f"× {pow(2.718281828, c):.2f}" for c in m.coefficients.values()],
     "Moyenne d'entraînement": [round(m.moyennes[v], 3) for v in m.coefficients],
+}), hide_index=True, width="stretch")
+
+nc = modele_nouveau_client()
+st.subheader("Modèle « nouveau client » (premier crédit)")
+st.caption(f"Version `{nc.version}`. Même méthode, sans l'indicateur de retards, pour les "
+           "clients qui n'ont jamais emprunté. Moins discriminant : voir le rapport ci-dessous.")
+st.dataframe(pd.DataFrame({
+    "Indicateur": [LIBELLES[v] for v in nc.coefficients],
+    "Coefficient": [round(c, 3) for c in nc.coefficients.values()],
+    "Rapport de cotes": [f"× {pow(2.718281828, c):.2f}" for c in nc.coefficients.values()],
 }), hide_index=True, width="stretch")
 
 st.subheader("Classes de risque")

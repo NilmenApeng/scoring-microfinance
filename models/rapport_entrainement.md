@@ -1,6 +1,6 @@
 # Rapport d'entraînement
 
-Généré le 2026-12-15 21:59 UTC par `python train.py --scenario mixte --graine 42`.
+Généré le 2026-12-15 23:05 UTC par `python train.py --scenario mixte --graine 42`.
 
 Environnement : python 3.13.18, numpy 2.5.3, pandas 3.0.5, scikit-learn 1.10.0.
 
@@ -41,6 +41,17 @@ Taux de défaut simulé : 28.1%.
 La régression logistique reste à moins de 0.02 d'AUC du meilleur modèle en validation croisée (écart : 0.000). Elle est retenue pour son explicabilité, conformément à la règle fixée.
 
 Version : `logit-mixte-g42-758049db`.
+
+## Modèle « nouveau client » (premier crédit)
+
+Un client sans prêt antérieur n'a pas d'indicateur de retards. Une seconde régression logistique, entraînée sur les mêmes dossiers sans cet indicateur, le score à partir des seules données Mobile Money, épargne et charge de dette.
+
+| Modèle | AUC CV (moy. ± é.-t.) | AUC test [IC 95 %] | Brier test |
+|---|---|---|---|
+| Régression logistique sans retards | 0.725 ± 0.027 | 0.694 [0.639 ; 0.751] | 0.182 |
+| Régression logistique complète | 0.769 ± 0.024 | 0.740 [0.686 ; 0.795] | 0.171 |
+
+Version : `logit-nc-mixte-g42-0d20850f`. Limite : il est entraîné sur des clients qui ont un historique ; de vrais primo-emprunteurs peuvent avoir un profil différent.
 
 ## Audit d'équité par zone (modèle de production, jeu de test)
 

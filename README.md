@@ -23,9 +23,13 @@ défaut expliquée, et l'instance habilitée enregistre une décision motivée.
 
 Non couverts : export PDF (F08), sauvegarde/restauration testée (F10), rectification tracée (F11).
 
-**Données manquantes** : si une information manque (ou si le client n'a jamais emprunté), le
-dossier n'est pas scoré et part en **examen manuel**. Une absence d'information n'est jamais
-traitée comme un risque.
+**Données manquantes** : si une information manque ou se contredit, le dossier n'est pas scoré
+et part en **examen manuel**. Une absence d'information n'est jamais traitée comme un risque.
+
+**Premier crédit** : un client qui n'a jamais emprunté n'a pas d'indicateur de retards. Il est
+scoré par un second modèle, « nouveau client » (`models/modele_nouveau_client.json`), entraîné
+sans cet indicateur, avec un avertissement : ce modèle est moins discriminant (voir le rapport
+d'entraînement).
 
 ## Données simulées et entraînement
 
@@ -45,9 +49,18 @@ mécaniquement la régression logistique. `train.py` compare désormais les troi
 - une règle de choix fixée avant les essais : la régression logistique est retenue pour son
   explicabilité si elle reste à moins de 0,02 d'AUC du meilleur modèle en validation croisée.
 
-Sorties : `models/modele_production.json` (coefficients lisibles), `models/rapport_entrainement.md`,
+Sorties : `models/modele_production.json` (coefficients lisibles), `models/modele_nouveau_client.json`,
+`models/rapport_entrainement.md`,
 `models/resultats.json`, `data/donnees_simulees_mixte.csv`. Un test vérifie que le réentraînement
 redonne les coefficients versionnés.
+
+Analyses complémentaires utilisées dans le mémoire (calibration, classes de risque, ablation
+par famille de données, écarts appariés entre modèles, exemples expliqués, temps de calcul) :
+
+```bash
+pip install matplotlib
+python analyses/analyse_complementaire.py   # sorties dans analyses/sorties/
+```
 
 ## Lancer en local
 

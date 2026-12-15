@@ -9,12 +9,14 @@ from __future__ import annotations
 
 import json
 import math
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from . import LIBELLES, VARIABLES
 
 CHEMIN_MODELE = Path(__file__).resolve().parent.parent / "models" / "modele_production.json"
+# Modèle sans historique de remboursement, pour les premiers crédits (« nouveau client »).
+CHEMIN_MODELE_NOUVEAU_CLIENT = CHEMIN_MODELE.with_name("modele_nouveau_client.json")
 
 # Classes de risque sur la probabilité de défaut estimée.
 # Seuils PROVISOIRES : à calibrer avec l'institution sur des données réelles.
@@ -58,6 +60,7 @@ class ModeleLogistique:
     coefficients: dict[str, float]
     constante: float
     bornes: dict[str, tuple[float, float]]
+    variables: list[str] = field(default_factory=lambda: list(VARIABLES))
 
     @classmethod
     def charger(cls, chemin: Path = CHEMIN_MODELE) -> "ModeleLogistique":
@@ -69,6 +72,7 @@ class ModeleLogistique:
             coefficients=d["coefficients"],
             constante=d["constante"],
             bornes={k: tuple(v) for k, v in d["bornes_entrainement"].items()},
+            variables=list(d.get("variables", VARIABLES)),
         )
 
     def _z(self, v: str, x: float) -> float:
@@ -76,12 +80,12 @@ class ModeleLogistique:
 
     def probabilite(self, indicateurs: dict[str, float]) -> float:
         logit = self.constante + sum(
-            self.coefficients[v] * self._z(v, indicateurs[v]) for v in VARIABLES
+            self.coefficients[v] * self._z(v, indicateurs[v]) for v in self.variables
         )
         return 1 / (1 + math.exp(-logit))
 
     def scorer(self, indicateurs: dict[str, float]) -> Score:
-        manquants = [v for v in VARIABLES if v not in indicateurs]
+        manquants = [v for v in self.variables if v not in indicateurs]
         if manquants:
             raise ValueError(f"Indicateurs manquants : {manquants}")
 
@@ -94,14 +98,14 @@ class ModeleLogistique:
             (
                 Facteur(v, LIBELLES[v], indicateurs[v],
                         round(self.coefficients[v] * self._z(v, indicateurs[v]), 4))
-                for v in VARIABLES
+                for v in self.variables
             ),
             key=lambda f: abs(f.contribution),
             reverse=True,
         )
 
         avertissements = []
-        for v in VARIABLES:
+        for v in self.variables:
             lo, hi = self.bornes[v]
             if not lo <= indicateurs[v] <= hi:
                 avertissements.append(

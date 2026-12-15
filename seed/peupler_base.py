@@ -35,7 +35,7 @@ sys.path.insert(0, str(RACINE))
 
 from scoring.auth import Utilisateur  # noqa: E402
 from scoring.features import DonneesBrutes  # noqa: E402
-from scoring.modele import ModeleLogistique  # noqa: E402
+from scoring.modele import CHEMIN_MODELE_NOUVEAU_CLIENT, ModeleLogistique  # noqa: E402
 from scoring.service import enregistrer_decision, evaluer_demande  # noqa: E402
 from scoring.stockage import Depot, DepotSQLite, DepotSupabase  # noqa: E402
 
@@ -113,6 +113,7 @@ def peupler(depot: Depot, donnees: dict, graine: int = 2026,
     maintenant = maintenant or datetime.now(timezone.utc)
     rng = np.random.default_rng(graine)
     modele = ModeleLogistique.charger()
+    modele_nc = ModeleLogistique.charger(CHEMIN_MODELE_NOUVEAU_CLIENT)
     d = DepotDate(depot)
     comite = [Utilisateur(c, "comite") for c in donnees["meta"]["comite"]]
 
@@ -125,6 +126,7 @@ def peupler(depot: Depot, donnees: dict, graine: int = 2026,
             d, modele, Utilisateur(dem["agent"], "agent"),
             dem["id_client"], dem["zone"], dem["montant"], dem["duree_mois"], dem["objet"],
             DonneesBrutes(**dem["donnees_brutes"]), ville=dem.get("ville"),
+            modele_nouveau_client=modele_nc,
         )
         bilan["demandes"] += 1
         bilan["statuts"][ev["statut"]] += 1
