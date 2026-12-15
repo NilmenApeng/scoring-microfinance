@@ -1,0 +1,118 @@
+{
+  "graine": 42,
+  "n": 2000,
+  "n_test": 400,
+  "environnement": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.10.0"
+  },
+  "scenarios": {
+    "lineaire": {
+      "taux_defaut": 0.306,
+      "modeles": {
+        "Régression logistique": {
+          "auc_cv_moyenne": 0.761,
+          "auc_cv_ecart_type": 0.021,
+          "auc_test": 0.767,
+          "auc_test_ic95": [
+            0.717,
+            0.815
+          ],
+          "brier_test": 0.171
+        },
+        "Forêt aléatoire": {
+          "auc_cv_moyenne": 0.738,
+          "auc_cv_ecart_type": 0.028,
+          "auc_test": 0.756,
+          "auc_test_ic95": [
+            0.704,
+            0.804
+          ],
+          "brier_test": 0.175
+        },
+        "Gradient boosting": {
+          "auc_cv_moyenne": 0.715,
+          "auc_cv_ecart_type": 0.034,
+          "auc_test": 0.722,
+          "auc_test_ic95": [
+            0.672,
+            0.778
+          ],
+          "brier_test": 0.189
+        }
+      }
+    },
+    "non_lineaire": {
+      "taux_defaut": 0.269,
+      "modeles": {
+        "Régression logistique": {
+          "auc_cv_moyenne": 0.756,
+          "auc_cv_ecart_type": 0.012,
+          "auc_test": 0.741,
+          "auc_test_ic95": [
+            0.682,
+            0.8
+          ],
+          "brier_test": 0.165
+        },
+        "Forêt aléatoire": {
+          "auc_cv_moyenne": 0.778,
+          "auc_cv_ecart_type": 0.029,
+          "auc_test": 0.756,
+          "auc_test_ic95": [
+            0.7,
+            0.815
+          ],
+          "brier_test": 0.157
+        },
+        "Gradient boosting": {
+          "auc_cv_moyenne": 0.758,
+          "auc_cv_ecart_type": 0.028,
+          "auc_test": 0.76,
+          "auc_test_ic95": [
+            0.708,
+            0.818
+          ],
+          "brier_test": 0.161
+        }
+      }
+    },
+    "mixte": {
+      "taux_defaut": 0.281,
+      "modeles": {
+        "Régression logistique": {
+          "auc_cv_moyenne": 0.769,
+          "auc_cv_ecart_type": 0.024,
+          "auc_test": 0.74,
+          "auc_test_ic95": [
+            0.686,
+            0.795
+          ],
+          "brier_test": 0.171
+        },
+        "Forêt aléatoire": {
+          "auc_cv_moyenne": 0.761,
+          "auc_cv_ecart_type": 0.018,
+          "auc_test": 0.724,
+          "auc_test_ic95": [
+            0.668,
+            0.781
+          ],
+          "brier_test": 0.176
+        },
+        "Gradient boosting": {
+          "auc_cv_moyenne": 0.739,
+          "auc_cv_ecart_type": 0.011,
+          "auc_test": 0.703,
+          "auc_test_ic95": [
+            0.643,
+            0.763
+          ],
+          "brier_test": 0.186
+        }
+      }
+    }
+  }
+}

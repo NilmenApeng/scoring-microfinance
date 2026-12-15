@@ -1,0 +1,174 @@
+import pytest
+
+from scoring import VARIABLES
+from scoring.auth import comptes, hacher, verifier
+from scoring.features import DonneesBrutes, calculer_indicateurs
+from scoring.modele import ModeleLogistique
+from scoring.service import AccesRefuse, enregistrer_decision, evaluer_demande, vue_dossiers
+from scoring.simulation import SCENARIOS, generer
+from scoring.stockage import DepotSQLite
+from scoring.auth import Utilisateur
+
+AGENT, COMITE = Utilisateur("a1", "agent"), Utilisateur("c1", "comite")
+
+
+@pytest.fixture
+def modele():
+    return ModeleLogistique.charger()
+
+
+@pytest.fixture
+def depot():
+    return DepotSQLite(":memory:")
+
+
+def bon_dossier(**surcharges):
+    base = dict(mois_observes=12, mois_avec_entrees=11, mois_avec_epargne=9,
+                echeances_total=24, echeances_en_retard=1,
+                revenu_mensuel=300_000, charges_mensuelles=60_000)
+    return DonneesBrutes(**(base | surcharges))
+
+
+# --- Simulation -----------------------------------------------------------------------
+
+@pytest.mark.parametrize("scenario", SCENARIOS)
+def test_simulation_reproductible(scenario):
+    a, b = generer(500, scenario, 42), generer(500, scenario, 42)
+    assert a.equals(b)
+    assert not a.equals(generer(500, scenario, 7))
+
+
+def test_simulation_bornes():
+    df = generer(2000, "mixte", 42)
+    for v in ("regularite_flux", "epargne", "retards"):
+        assert df[v].between(0, 1).all()
+    assert df["charge_dette"].between(0.1, 1.2).all()
+    assert 0.15 < df["defaut"].mean() < 0.40
+
+
+# --- Indicateurs ----------------------------------------------------------------------
+
+def test_indicateurs_calcules():
+    r = calculer_indicateurs(bon_dossier())
+    assert r.complet
+    assert r.indicateurs == {"regularite_flux": 0.9167, "epargne": 0.75,
+                             "retards": 0.0417, "charge_dette": 0.2}
+
+
+def test_donnee_manquante_part_en_examen_manuel():
+    r = calculer_indicateurs(bon_dossier(revenu_mensuel=None))
+    assert not r.complet and "revenu_mensuel" in r.manquants
+
+
+def test_premier_credit_sans_historique_nest_pas_penalise():
+    r = calculer_indicateurs(bon_dossier(echeances_total=0, echeances_en_retard=0))
+    assert not r.complet and "historique_de_remboursement" in r.manquants
+    assert "retards" not in r.indicateurs
+
+
+def test_incoherence_detectee():
+    r = calculer_indicateurs(bon_dossier(echeances_en_retard=30))
+    assert r.erreurs
+
+
+def test_charge_de_dette_bornee_et_signalee():
+    r = calculer_indicateurs(bon_dossier(charges_mensuelles=600_000))
+    assert r.indicateurs["charge_dette"] == 1.2 and r.avertissements
+
+
+# --- Modèle ---------------------------------------------------------------------------
+
+def test_score_et_explication(modele):
+    s = modele.scorer({"regularite_flux": 0.3, "epargne": 0.2, "retards": 0.6, "charge_dette": 0.9})
+    assert 0 < s.probabilite < 1 and s.classe in "ABCDE" and s.version_modele == modele.version
+    assert {f.variable for f in s.facteurs} == set(VARIABLES)
+    # Les contributions sont triées par importance et cohérentes avec la probabilité.
+    assert abs(s.facteurs[0].contribution) >= abs(s.facteurs[-1].contribution)
+
+
+def test_sens_des_effets(modele):
+    bon = {"regularite_flux": 0.9, "epargne": 0.8, "retards": 0.05, "charge_dette": 0.2}
+    mauvais = {"regularite_flux": 0.2, "epargne": 0.1, "retards": 0.7, "charge_dette": 1.1}
+    assert modele.probabilite(bon) < modele.probabilite(mauvais)
+    for v in VARIABLES:  # monotonie variable par variable
+        pire = dict(bon, **{v: mauvais[v]})
+        assert modele.probabilite(pire) > modele.probabilite(bon)
+
+
+def test_somme_des_contributions_egale_le_logit(modele):
+    import math
+    x = {"regularite_flux": 0.4, "epargne": 0.3, "retards": 0.3, "charge_dette": 0.7}
+    s = modele.scorer(x)
+    logit = modele.constante + sum(f.contribution for f in s.facteurs)
+    assert math.isclose(1 / (1 + math.exp(-logit)), s.probabilite, abs_tol=1e-3)
+
+
+# --- Parcours métier ------------------------------------------------------------------
+
+def test_parcours_complet(depot, modele):
+    ev = evaluer_demande(depot, modele, AGENT, "CLI-001", "rurale", 200_000, 12, "Stock", bon_dossier())
+    assert ev["statut"] == "score" and ev["probabilite"] is not None
+    enregistrer_decision(depot, COMITE, ev["id_evaluation"], "accorde", "Bon historique, montant adapté.")
+    df = vue_dossiers(depot)
+    assert len(df) == 1 and df.loc[0, "decision"] == "accorde"
+    actions = [j["action"] for j in depot.lister("journal")]
+    assert actions == ["evaluation", "decision"]
+
+
+def test_examen_manuel_enregistre(depot, modele):
+    ev = evaluer_demande(depot, modele, AGENT, "CLI-002", "urbaine", 100_000, 6, "",
+                         bon_dossier(mois_avec_epargne=None))
+    assert ev["statut"] == "examen_manuel" and ev["probabilite"] is None
+    assert "mois_avec_epargne" in ev["motif_examen"]
+
+
+def test_meme_client_plusieurs_demandes(depot, modele):
+    for _ in range(2):
+        evaluer_demande(depot, modele, AGENT, "CLI-003", "urbaine", 50_000, 3, "", bon_dossier())
+    assert len(depot.lister("clients")) == 1 and len(depot.lister("demandes")) == 2
+
+
+def test_droits_par_role(depot, modele):
+    with pytest.raises(AccesRefuse):
+        evaluer_demande(depot, modele, COMITE, "CLI-004", "urbaine", 1, 1, "", bon_dossier())
+    ev = evaluer_demande(depot, modele, AGENT, "CLI-004", "urbaine", 1000, 1, "", bon_dossier())
+    with pytest.raises(AccesRefuse):
+        enregistrer_decision(depot, AGENT, ev["id_evaluation"], "accorde", "Je m'auto-valide.")
+
+
+def test_motif_obligatoire(depot, modele):
+    ev = evaluer_demande(depot, modele, AGENT, "CLI-005", "urbaine", 1000, 1, "", bon_dossier())
+    with pytest.raises(ValueError):
+        enregistrer_decision(depot, COMITE, ev["id_evaluation"], "refuse", "non")
+
+
+# --- Authentification -----------------------------------------------------------------
+
+def test_authentification():
+    sel, emp = hacher("un-mot-de-passe-long")
+    liste = {"awa": {"role": "agent", "sel": sel, "empreinte": emp}}
+    assert verifier("awa", "un-mot-de-passe-long", liste).role == "agent"
+    assert verifier("awa", "mauvais", liste) is None
+    assert verifier("inconnu", "x", liste) is None
+
+
+def test_mode_demo_seulement_sans_comptes():
+    _, demo = comptes({})
+    assert demo
+    _, demo = comptes({"utilisateurs": {"awa": {"role": "agent", "sel": "00", "empreinte": "x"}}})
+    assert not demo
+
+
+# --- Reproductibilité ----------------------------------------------------------------------
+
+def test_modele_versionne_reproductible(modele):
+    """Relancer l'entraînement redonne les coefficients du modèle versionné dans Git."""
+    import json
+    from train import ajuster_production
+    from scoring.modele import CHEMIN_MODELE
+
+    ref = json.loads(CHEMIN_MODELE.read_text(encoding="utf-8"))
+    nouveau = ajuster_production(ref["scenario_simulation"], ref["graine"])
+    for v in VARIABLES:
+        assert nouveau["coefficients"][v] == pytest.approx(ref["coefficients"][v], abs=1e-3)
+    assert nouveau["constante"] == pytest.approx(ref["constante"], abs=1e-3)
