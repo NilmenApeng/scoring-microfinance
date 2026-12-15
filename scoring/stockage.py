@@ -36,7 +36,7 @@ def _maintenant() -> str:
 
 SCHEMA_SQLITE = """
 create table if not exists clients (
-    id_client text primary key, zone text, cree_le text not null);
+    id_client text primary key, zone text, ville text, cree_le text not null);
 create table if not exists demandes (
     id_demande text primary key, id_client text not null references clients(id_client),
     montant real not null check (montant > 0), duree_mois integer not null check (duree_mois > 0),
@@ -68,6 +68,11 @@ class DepotSQLite:
         self.cx.row_factory = sqlite3.Row
         self.cx.execute("pragma foreign_keys = on")
         self.cx.executescript(SCHEMA_SQLITE)
+        # Migration d'une base locale créée avant l'ajout de la colonne « ville ».
+        colonnes = {r["name"] for r in self.cx.execute("pragma table_info(clients)")}
+        if "ville" not in colonnes:
+            with self.cx:
+                self.cx.execute("alter table clients add column ville text")
 
     def ajouter(self, table: str, ligne: dict[str, Any]) -> dict[str, Any]:
         assert table in TABLES

@@ -30,6 +30,7 @@ if classes:
 tableau = pd.DataFrame({
     "Date": vue["cree_le"].dt.tz_convert(None).dt.strftime("%d/%m/%Y %H:%M"),
     "Client": vue["id_client"],
+    "Localité": vue["ville"].fillna("—"),
     "Montant (FCFA)": vue["montant"].map(lambda m: f"{m:,.0f}".replace(",", " ")),
     "Statut": vue["statut"].map({"score": "Scoré", "examen_manuel": "Examen manuel"}),
     "Proba. défaut": vue["probabilite"].map(lambda p: "" if pd.isna(p) else f"{p:.1%}"),
@@ -55,7 +56,7 @@ r = vue.set_index("id_evaluation").loc[choix]
 
 c1, c2 = st.columns([3, 2])
 with c1:
-    st.markdown(f"**Client** `{r['id_client']}` · zone {r['zone']} · "
+    st.markdown(f"**Client** `{r['id_client']}` · {r['ville'] if pd.notna(r['ville']) else 'localité non précisée'} ({r['zone']}) · "
                 f"**{r['montant']:,.0f} FCFA** sur {r['duree_mois']} mois".replace(",", " "))
     if r["statut"] == "score":
         st.markdown(f"Probabilité de défaut **{r['probabilite']:.1%}** · classe **{r['classe']}** "

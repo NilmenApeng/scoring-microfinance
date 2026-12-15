@@ -1,3 +1,4 @@
+import pandas as pd
 import pytest
 
 from scoring import VARIABLES
@@ -172,3 +173,27 @@ def test_modele_versionne_reproductible(modele):
     for v in VARIABLES:
         assert nouveau["coefficients"][v] == pytest.approx(ref["coefficients"][v], abs=1e-3)
     assert nouveau["constante"] == pytest.approx(ref["constante"], abs=1e-3)
+
+
+def test_ville_enregistree_et_visible(depot, modele):
+    evaluer_demande(depot, modele, AGENT, "CLI-006", "rurale", 1000, 1, "", bon_dossier(), ville="Soubré")
+    evaluer_demande(depot, modele, AGENT, "CLI-007", "urbaine", 1000, 1, "", bon_dossier())
+    df = vue_dossiers(depot).set_index("id_client")
+    assert df.loc["CLI-006", "ville"] == "Soubré" and df.loc["CLI-006", "zone"] == "rurale"
+    assert pd.isna(df.loc["CLI-007", "ville"])
+
+
+def test_villes_ont_une_zone_valide():
+    from scoring import VILLES
+    assert VILLES and set(VILLES.values()) <= {"urbaine", "rurale"}
+
+
+def test_migration_base_locale_sans_ville(tmp_path):
+    import sqlite3
+    chemin = tmp_path / "ancienne.db"
+    cx = sqlite3.connect(chemin)
+    cx.execute("create table clients (id_client text primary key, zone text, cree_le text not null)")
+    cx.commit(); cx.close()
+    d = DepotSQLite(chemin)
+    d.ajouter("clients", {"id_client": "X", "zone": "rurale", "ville": "Divo"})
+    assert d.lister("clients")[0]["ville"] == "Divo"
