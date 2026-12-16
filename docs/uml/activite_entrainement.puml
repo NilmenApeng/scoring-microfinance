@@ -1,0 +1,27 @@
+@startuml activite_entrainement
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+start
+:Générer 2 000 dossiers simulés\n(3 scénarios, graine 42);
+:Séparer 1 600 apprentissage / 400 test\n(stratifié sur le défaut);
+fork
+  :Régression logistique;
+fork again
+  :Forêt aléatoire;
+fork again
+  :Gradient boosting;
+end fork
+:Validation croisée à 5 plis (AUC)\npuis AUC [IC bootstrap] et Brier sur le test;
+if (Écart d'AUC CV avec le meilleur ≤ 0,02 ?) then (oui)
+  :Retenir la régression logistique\n(règle fixée avant les essais);
+else (non)
+  :Réexaminer le modèle de production;
+  stop
+endif
+:Entraîner le modèle « nouveau client »\n(sans l'indicateur de retards);
+:Exporter les modèles en JSON\n(version = empreinte des coefficients);
+:Rapport d'entraînement, audit par zone;
+:Test automatique : réentraîner\nredonne les coefficients versionnés;
+stop
+@enduml

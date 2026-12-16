@@ -1,0 +1,53 @@
+{
+  "version": "logit-nc-mixte-g42-0d20850f",
+  "type": "regression_logistique",
+  "scenario_simulation": "mixte",
+  "graine": 42,
+  "variables": [
+    "regularite_flux",
+    "epargne",
+    "charge_dette"
+  ],
+  "standardisation": {
+    "moyennes": {
+      "regularite_flux": 0.541548375,
+      "epargne": 0.47138418750000005,
+      "charge_dette": 0.6575320000000001
+    },
+    "ecarts_types": {
+      "regularite_flux": 0.1747075192210094,
+      "epargne": 0.20655053496351647,
+      "charge_dette": 0.31993698649265295
+    }
+  },
+  "coefficients": {
+    "regularite_flux": -0.4387540214138452,
+    "epargne": -0.33728349221308146,
+    "charge_dette": 0.6285125228181281
+  },
+  "constante": -1.1016277867756787,
+  "bornes_entrainement": {
+    "regularite_flux": [
+      0.0,
+      0.9738
+    ],
+    "epargne": [
+      0.0,
+      1.0
+    ],
+    "charge_dette": [
+      0.1005,
+      1.2
+    ]
+  },
+  "performances_test": {
+    "auc_cv_moyenne": 0.725,
+    "auc_cv_ecart_type": 0.027,
+    "auc_test": 0.694,
+    "auc_test_ic95": [
+      0.639,
+      0.751
+    ],
+    "brier_test": 0.182
+  }
+}

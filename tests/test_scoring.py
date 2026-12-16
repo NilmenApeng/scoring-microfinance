@@ -4,7 +4,7 @@ import pytest
 from scoring import VARIABLES
 from scoring.auth import comptes, hacher, verifier
 from scoring.features import DonneesBrutes, calculer_indicateurs
-from scoring.modele import ModeleLogistique
+from scoring.modele import CHEMIN_MODELE_NOUVEAU_CLIENT, ModeleLogistique
 from scoring.service import AccesRefuse, enregistrer_decision, evaluer_demande, vue_dossiers
 from scoring.simulation import SCENARIOS, generer
 from scoring.stockage import DepotSQLite
@@ -143,6 +143,28 @@ def test_motif_obligatoire(depot, modele):
         enregistrer_decision(depot, COMITE, ev["id_evaluation"], "refuse", "non")
 
 
+def test_premier_credit_score_par_le_modele_nouveau_client(depot, modele):
+    nc = ModeleLogistique.charger(CHEMIN_MODELE_NOUVEAU_CLIENT)
+    assert "retards" not in nc.variables
+    brutes = bon_dossier(echeances_total=0, echeances_en_retard=0)
+    ev = evaluer_demande(depot, modele, AGENT, "CLI-008", "rurale", 100_000, 6, "", brutes,
+                         modele_nouveau_client=nc)
+    assert ev["statut"] == "score" and ev["version_modele"] == nc.version
+    assert {f["variable"] for f in ev["facteurs"]} == set(nc.variables)
+    assert ev["avertissements"][0].startswith("Premier crédit")
+    # Sans modèle « nouveau client », le comportement prudent reste l'examen manuel.
+    ev2 = evaluer_demande(depot, modele, AGENT, "CLI-009", "rurale", 100_000, 6, "", brutes)
+    assert ev2["statut"] == "examen_manuel"
+
+
+def test_autre_manque_reste_en_examen_manuel_meme_avec_modele_nouveau_client(depot, modele):
+    nc = ModeleLogistique.charger(CHEMIN_MODELE_NOUVEAU_CLIENT)
+    brutes = bon_dossier(echeances_total=0, echeances_en_retard=0, revenu_mensuel=None)
+    ev = evaluer_demande(depot, modele, AGENT, "CLI-010", "rurale", 100_000, 6, "", brutes,
+                         modele_nouveau_client=nc)
+    assert ev["statut"] == "examen_manuel"
+
+
 # --- Authentification -----------------------------------------------------------------
 
 def test_authentification():
@@ -173,6 +195,17 @@ def test_modele_versionne_reproductible(modele):
     for v in VARIABLES:
         assert nouveau["coefficients"][v] == pytest.approx(ref["coefficients"][v], abs=1e-3)
     assert nouveau["constante"] == pytest.approx(ref["constante"], abs=1e-3)
+
+
+def test_modele_nouveau_client_reproductible():
+    import json
+    from train import VARIABLES_NOUVEAU_CLIENT, ajuster_production
+
+    ref = json.loads(CHEMIN_MODELE_NOUVEAU_CLIENT.read_text(encoding="utf-8"))
+    assert ref["variables"] == VARIABLES_NOUVEAU_CLIENT
+    nouveau = ajuster_production(ref["scenario_simulation"], ref["graine"], VARIABLES_NOUVEAU_CLIENT)
+    for v in VARIABLES_NOUVEAU_CLIENT:
+        assert nouveau["coefficients"][v] == pytest.approx(ref["coefficients"][v], abs=1e-3)
 
 
 def test_ville_enregistree_et_visible(depot, modele):

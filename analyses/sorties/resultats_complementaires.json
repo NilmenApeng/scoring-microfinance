@@ -1,0 +1,411 @@
+{
+  "graine": 42,
+  "n": 2000,
+  "n_test": 400,
+  "n_bootstrap": 1000,
+  "version_modele": "logit-mixte-g42-758049db",
+  "auc_production_recalculee": 0.74,
+  "brier": {
+    "taux_defaut_apprentissage": 0.281,
+    "taux_defaut_test": 0.282,
+    "brier_reference_constante": 0.203,
+    "brier_modele": 0.171,
+    "brier_skill_score": 0.158
+  },
+  "calibration": [
+    {
+      "predit": 0.047,
+      "observe": 0.06
+    },
+    {
+      "predit": 0.097,
+      "observe": 0.16
+    },
+    {
+      "predit": 0.15,
+      "observe": 0.1
+    },
+    {
+      "predit": 0.207,
+      "observe": 0.24
+    },
+    {
+      "predit": 0.278,
+      "observe": 0.32
+    },
+    {
+      "predit": 0.355,
+      "observe": 0.34
+    },
+    {
+      "predit": 0.452,
+      "observe": 0.38
+    },
+    {
+      "predit": 0.649,
+      "observe": 0.66
+    }
+  ],
+  "classes": [
+    {
+      "classe": "A",
+      "libelle": "Risque faible",
+      "recommandation": "Avis favorable",
+      "intervalle": [
+        0.0,
+        0.1
+      ],
+      "dossiers": 78,
+      "part": 0.195,
+      "defaut_observe": 0.09,
+      "proba_moyenne": 0.061
+    },
+    {
+      "classe": "B",
+      "libelle": "Risque modéré",
+      "recommandation": "Avis favorable",
+      "intervalle": [
+        0.1,
+        0.2
+      ],
+      "dossiers": 93,
+      "part": 0.233,
+      "defaut_observe": 0.14,
+      "proba_moyenne": 0.148
+    },
+    {
+      "classe": "C",
+      "libelle": "Risque intermédiaire",
+      "recommandation": "Examen approfondi",
+      "intervalle": [
+        0.2,
+        0.35
+      ],
+      "dossiers": 101,
+      "part": 0.253,
+      "defaut_observe": 0.307,
+      "proba_moyenne": 0.275
+    },
+    {
+      "classe": "D",
+      "libelle": "Risque élevé",
+      "recommandation": "Avis défavorable",
+      "intervalle": [
+        0.35,
+        0.5
+      ],
+      "dossiers": 68,
+      "part": 0.17,
+      "defaut_observe": 0.382,
+      "proba_moyenne": 0.41
+    },
+    {
+      "classe": "E",
+      "libelle": "Risque très élevé",
+      "recommandation": "Avis défavorable",
+      "intervalle": [
+        0.5,
+        1.0
+      ],
+      "dossiers": 60,
+      "part": 0.15,
+      "defaut_observe": 0.6,
+      "proba_moyenne": 0.625
+    }
+  ],
+  "strategie": [
+    {
+      "seuil": 0.1,
+      "jusqua_classe": "A",
+      "taux_acceptation": 0.195,
+      "taux_defaut_acceptes": 0.09
+    },
+    {
+      "seuil": 0.2,
+      "jusqua_classe": "B",
+      "taux_acceptation": 0.427,
+      "taux_defaut_acceptes": 0.117
+    },
+    {
+      "seuil": 0.35,
+      "jusqua_classe": "C",
+      "taux_acceptation": 0.68,
+      "taux_defaut_acceptes": 0.188
+    },
+    {
+      "seuil": 0.5,
+      "jusqua_classe": "D",
+      "taux_acceptation": 0.85,
+      "taux_defaut_acceptes": 0.226
+    }
+  ],
+  "confusion_seuil_favorable": {
+    "seuil": 0.2,
+    "favorable_et_rembourse": 151,
+    "favorable_et_defaut": 20,
+    "non_favorable_et_rembourse": 136,
+    "non_favorable_et_defaut": 93
+  },
+  "ablation": {
+    "Déclaratif seul (charge de dette)": {
+      "variables": [
+        "charge_dette"
+      ],
+      "auc_cv": 0.66,
+      "auc_cv_ecart_type": 0.019,
+      "auc_test": 0.606,
+      "auc_test_ic95": [
+        0.539,
+        0.669
+      ],
+      "brier_test": 0.198,
+      "ecart_avec_complet": 0.133,
+      "ecart_avec_complet_ic95": [
+        0.079,
+        0.188
+      ]
+    },
+    "Déclaratif + historique de remboursement": {
+      "variables": [
+        "charge_dette",
+        "retards"
+      ],
+      "auc_cv": 0.738,
+      "auc_cv_ecart_type": 0.015,
+      "auc_test": 0.702,
+      "auc_test_ic95": [
+        0.646,
+        0.756
+      ],
+      "brier_test": 0.181,
+      "ecart_avec_complet": 0.038,
+      "ecart_avec_complet_ic95": [
+        0.009,
+        0.069
+      ]
+    },
+    "Déclaratif + Mobile Money + épargne (nouveau client)": {
+      "variables": [
+        "charge_dette",
+        "regularite_flux",
+        "epargne"
+      ],
+      "auc_cv": 0.725,
+      "auc_cv_ecart_type": 0.027,
+      "auc_test": 0.694,
+      "auc_test_ic95": [
+        0.639,
+        0.751
+      ],
+      "brier_test": 0.182,
+      "ecart_avec_complet": 0.046,
+      "ecart_avec_complet_ic95": [
+        0.015,
+        0.074
+      ]
+    },
+    "Complet (4 indicateurs)": {
+      "variables": [
+        "regularite_flux",
+        "epargne",
+        "retards",
+        "charge_dette"
+      ],
+      "auc_cv": 0.769,
+      "auc_cv_ecart_type": 0.024,
+      "auc_test": 0.74,
+      "auc_test_ic95": [
+        0.686,
+        0.795
+      ],
+      "brier_test": 0.171,
+      "ecart_avec_complet": 0.0,
+      "ecart_avec_complet_ic95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "ecarts_algorithmes": {
+    "Logistique - Forêt aléatoire": {
+      "ecart_auc": 0.016,
+      "ic95": [
+        -0.009,
+        0.04
+      ],
+      "part_bootstrap_logistique_meilleure": 0.891
+    },
+    "Logistique - Gradient boosting": {
+      "ecart_auc": 0.037,
+      "ic95": [
+        0.004,
+        0.072
+      ],
+      "part_bootstrap_logistique_meilleure": 0.986
+    }
+  },
+  "coefficients": [
+    {
+      "variable": "regularite_flux",
+      "libelle": "Régularité des flux",
+      "coefficient": -0.298,
+      "ic95": [
+        -0.453,
+        -0.153
+      ],
+      "rapport_de_cotes_par_ecart_type": 0.743,
+      "ecart_type_variable": 0.175
+    },
+    {
+      "variable": "epargne",
+      "libelle": "Régularité de l'épargne",
+      "coefficient": -0.354,
+      "ic95": [
+        -0.492,
+        -0.223
+      ],
+      "rapport_de_cotes_par_ecart_type": 0.702,
+      "ecart_type_variable": 0.207
+    },
+    {
+      "variable": "retards",
+      "libelle": "Retards de paiement",
+      "coefficient": 0.608,
+      "ic95": [
+        0.48,
+        0.743
+      ],
+      "rapport_de_cotes_par_ecart_type": 1.837,
+      "ecart_type_variable": 0.163
+    },
+    {
+      "variable": "charge_dette",
+      "libelle": "Charge de dette",
+      "coefficient": 0.7,
+      "ic95": [
+        0.568,
+        0.851
+      ],
+      "rapport_de_cotes_par_ecart_type": 2.014,
+      "ecart_type_variable": 0.32
+    }
+  ],
+  "constante": -1.171,
+  "exemples": {
+    "commercante_reguliere": {
+      "indicateurs": {
+        "regularite_flux": 0.9167,
+        "epargne": 0.75,
+        "retards": 0.0417,
+        "charge_dette": 0.2
+      },
+      "probabilite": 0.017,
+      "classe": "A",
+      "recommandation": "Avis favorable",
+      "facteurs": [
+        {
+          "variable": "charge_dette",
+          "libelle": "Charge de dette",
+          "valeur": 0.2,
+          "contribution": -1.0013
+        },
+        {
+          "variable": "retards",
+          "libelle": "Retards de paiement",
+          "valeur": 0.0417,
+          "contribution": -0.7664
+        },
+        {
+          "variable": "regularite_flux",
+          "libelle": "Régularité des flux",
+          "valeur": 0.9167,
+          "contribution": -0.6392
+        },
+        {
+          "variable": "epargne",
+          "libelle": "Régularité de l'épargne",
+          "valeur": 0.75,
+          "contribution": -0.4777
+        }
+      ]
+    },
+    "artisan_fragile": {
+      "indicateurs": {
+        "regularite_flux": 0.5,
+        "epargne": 0.1667,
+        "retards": 0.4167,
+        "charge_dette": 0.9
+      },
+      "probabilite": 0.6421,
+      "classe": "E",
+      "recommandation": "Avis défavorable",
+      "facteurs": [
+        {
+          "variable": "retards",
+          "libelle": "Retards de paiement",
+          "valeur": 0.4167,
+          "contribution": 0.6312
+        },
+        {
+          "variable": "charge_dette",
+          "libelle": "Charge de dette",
+          "valeur": 0.9,
+          "contribution": 0.5306
+        },
+        {
+          "variable": "epargne",
+          "libelle": "Régularité de l'épargne",
+          "valeur": 0.1667,
+          "contribution": 0.5223
+        },
+        {
+          "variable": "regularite_flux",
+          "libelle": "Régularité des flux",
+          "valeur": 0.5,
+          "contribution": 0.0708
+        }
+      ]
+    },
+    "premier_credit": {
+      "statut": "score",
+      "version_modele": "logit-nc-mixte-g42-0d20850f",
+      "indicateurs": {
+        "regularite_flux": 0.8333,
+        "epargne": 0.5,
+        "charge_dette": 0.15
+      },
+      "probabilite": 0.0532,
+      "classe": "A",
+      "recommandation": "Avis favorable",
+      "facteurs": [
+        {
+          "variable": "charge_dette",
+          "libelle": "Charge de dette",
+          "valeur": 0.15,
+          "contribution": -0.997
+        },
+        {
+          "variable": "regularite_flux",
+          "libelle": "Régularité des flux",
+          "valeur": 0.8333,
+          "contribution": -0.7327
+        },
+        {
+          "variable": "epargne",
+          "libelle": "Régularité de l'épargne",
+          "valeur": 0.5,
+          "contribution": -0.0467
+        }
+      ],
+      "avertissements": [
+        "Premier crédit : aucun historique de remboursement. Le score est calculé par le modèle « nouveau client » (sans l'indicateur de retards), moins discriminant que le modèle complet. Un examen attentif est recommandé.",
+        "Modèle entraîné sur données simulées : le score illustre la méthode et ne mesure pas un risque réel. La décision revient à l'instance habilitée."
+      ]
+    }
+  },
+  "temps": {
+    "score_ms": 0.0045,
+    "evaluation_complete_sqlite_ms": 0.099,
+    "remarque": "Mesure locale, base SQLite en mémoire ; Supabase ajoute la latence réseau."
+  }
+}

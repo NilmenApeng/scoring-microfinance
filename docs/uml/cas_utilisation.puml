@@ -1,0 +1,39 @@
+@startuml cas_utilisation
+left to right direction
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam packageStyle rectangle
+actor "Agent de crédit" as Agent
+actor "Instance de décision\n(comité de crédit)" as Comite
+actor "Administrateur" as Admin
+Admin -|> Agent
+Admin -|> Comite
+rectangle "Plateforme de scoring" {
+  usecase "Se connecter" as UC0
+  usecase "Saisir une demande\net ses données" as UC1
+  usecase "Calculer les indicateurs\net contrôler les données" as UC2
+  usecase "Obtenir un score expliqué" as UC3
+  usecase "Orienter en examen manuel" as UC4
+  usecase "Consulter dossiers\net historique" as UC5
+  usecase "Enregistrer une décision\nmotivée" as UC6
+  usecase "Exporter en CSV" as UC7
+  usecase "Suivre le tableau de bord\net l'audit d'équité" as UC8
+  usecase "Consulter la fiche du modèle" as UC9
+  usecase "Consulter le journal" as UC10
+}
+Agent --> UC0
+Agent --> UC1
+UC1 ..> UC2 : <<include>>
+UC2 <.. UC3 : <<extend>>\n[données complètes\nou premier crédit]
+UC2 <.. UC4 : <<extend>>\n[donnée manquante\nou incohérente]
+Agent --> UC5
+Agent --> UC8
+Agent --> UC9
+Comite --> UC0
+Comite --> UC5
+Comite --> UC6
+UC5 <.. UC7 : <<extend>>
+Comite --> UC8
+Admin --> UC10
+@enduml

@@ -1341,7 +1341,7 @@
     "charges_mensuelles": 30000
    },
    "profil": "atypique",
-   "examen_manuel_attendu": "premier crédit, pas d'historique de remboursement"
+   "examen_manuel_attendu": null
   },
   {
    "id_client": "DEMO-0085",
@@ -2496,7 +2496,7 @@
     "charges_mensuelles": 30000
    },
    "profil": "atypique",
-   "examen_manuel_attendu": "premier crédit, pas d'historique de remboursement"
+   "examen_manuel_attendu": null
   },
   {
    "id_client": "DEMO-0088",
@@ -3168,7 +3168,7 @@
     "charges_mensuelles": 30000
    },
    "profil": "atypique",
-   "examen_manuel_attendu": "premier crédit, pas d'historique de remboursement"
+   "examen_manuel_attendu": null
   },
   {
    "id_client": "DEMO-0027",
@@ -4428,7 +4428,7 @@
     "charges_mensuelles": 30000
    },
    "profil": "atypique",
-   "examen_manuel_attendu": "premier crédit, pas d'historique de remboursement"
+   "examen_manuel_attendu": null
   },
   {
    "id_client": "DEMO-0009",
@@ -4995,7 +4995,7 @@
     "charges_mensuelles": 30000
    },
    "profil": "atypique",
-   "examen_manuel_attendu": "premier crédit, pas d'historique de remboursement"
+   "examen_manuel_attendu": null
   },
   {
    "id_client": "DEMO-0029",

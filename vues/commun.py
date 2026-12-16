@@ -6,7 +6,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from scoring.auth import Utilisateur
-from scoring.modele import ModeleLogistique
+from scoring.modele import CHEMIN_MODELE_NOUVEAU_CLIENT, ModeleLogistique
 from scoring.stockage import Depot, creer_depot
 from seed.peupler_base import charger_si_vide
 
@@ -35,6 +35,12 @@ def depot() -> Depot:
 @st.cache_resource
 def modele() -> ModeleLogistique:
     return ModeleLogistique.charger()
+
+
+@st.cache_resource
+def modele_nouveau_client() -> ModeleLogistique:
+    """Modèle sans historique de remboursement, utilisé pour les premiers crédits."""
+    return ModeleLogistique.charger(CHEMIN_MODELE_NOUVEAU_CLIENT)
 
 
 def utilisateur() -> Utilisateur:

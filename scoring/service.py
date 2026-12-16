@@ -32,7 +32,15 @@ def evaluer_demande(
     objet: str,
     brutes: DonneesBrutes,
     ville: str | None = None,
+    modele_nouveau_client: ModeleLogistique | None = None,
 ) -> dict[str, Any]:
+    """Évalue une demande et l'enregistre.
+
+    Un premier crédit (aucune échéance passée) n'a pas d'indicateur de retards. Si
+    ``modele_nouveau_client`` est fourni, le dossier est scoré par ce modèle sans historique,
+    avec un avertissement ; sinon il part en examen manuel. Toute autre information manquante
+    ou incohérente envoie le dossier en examen manuel.
+    """
     if not u.peut("evaluation"):
         raise AccesRefuse("Ce rôle ne peut pas créer d'évaluation.")
     id_client = id_client.strip()
@@ -47,15 +55,21 @@ def evaluer_demande(
     })
 
     calcul = calculer_indicateurs(brutes)
+    premier_credit = (
+        modele_nouveau_client is not None
+        and not calcul.erreurs
+        and calcul.manquants == ["historique_de_remboursement"]
+    )
+    modele_utilise = modele_nouveau_client if premier_credit else modele
     evaluation: dict[str, Any] = {
         "id_demande": demande["id_demande"],
         "donnees_brutes": asdict(brutes),
         "indicateurs": calcul.indicateurs or None,
-        "version_modele": modele.version,
+        "version_modele": modele_utilise.version,
         "agent": u.identifiant,
     }
-    if calcul.complet:
-        s = modele.scorer(calcul.indicateurs)
+    if calcul.complet or premier_credit:
+        s = modele_utilise.scorer(calcul.indicateurs)
         evaluation.update(
             statut="score", probabilite=s.probabilite, classe=s.classe,
             recommandation=s.recommandation,
@@ -63,6 +77,11 @@ def evaluer_demande(
                        "contribution": f.contribution} for f in s.facteurs],
         )
         avertissements = calcul.avertissements + s.avertissements
+        if premier_credit:
+            avertissements.insert(0, (
+                "Premier crédit : aucun historique de remboursement. Le score est calculé par "
+                "le modèle « nouveau client » (sans l'indicateur de retards), moins "
+                "discriminant que le modèle complet. Un examen attentif est recommandé."))
     else:
         motifs = [f"Information manquante : {m}" for m in calcul.manquants] + calcul.erreurs
         evaluation.update(statut="examen_manuel", motif_examen=" ; ".join(motifs),
@@ -72,7 +91,7 @@ def evaluer_demande(
     evaluation = depot.ajouter("evaluations", evaluation)
     journaliser(depot, u, "evaluation", {
         "id_evaluation": evaluation["id_evaluation"], "statut": evaluation["statut"],
-        "version_modele": modele.version,
+        "version_modele": modele_utilise.version,
     })
     evaluation["avertissements"] = avertissements
     return evaluation

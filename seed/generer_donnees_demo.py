@@ -110,7 +110,8 @@ def _donnees_normales(rng: np.random.Generator, profil: str, zone: str) -> dict:
 
 
 def _donnees_atypiques(rng: np.random.Generator, k: int) -> tuple[dict, str]:
-    """Cas qui déclenchent l'examen manuel (règles de scoring/features.py)."""
+    """Cas particuliers : premier crédit (scoré par le modèle « nouveau client ») et dossiers
+    incomplets ou incohérents, qui partent en examen manuel (règles de scoring/features.py)."""
     mois = int(rng.choice([6, 12]))
     base = {
         "mois_observes": mois,
@@ -124,7 +125,7 @@ def _donnees_atypiques(rng: np.random.Generator, k: int) -> tuple[dict, str]:
     cas = k % 3
     if cas == 0:
         base.update(echeances_total=0, echeances_en_retard=0)
-        return base, "premier crédit, pas d'historique de remboursement"
+        return base, None  # premier crédit : scoré sans historique, pas d'examen manuel
     if cas == 1:
         base.update(echeances_total=6, echeances_en_retard=8)
         return base, "incohérence : retards supérieurs aux échéances"

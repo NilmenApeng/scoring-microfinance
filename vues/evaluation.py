@@ -3,13 +3,15 @@ import streamlit as st
 from scoring import VILLES
 from scoring.features import DonneesBrutes
 from scoring.service import evaluer_demande
-from vues.commun import CLASSES_COULEURS, depot, exiger, graphique_facteurs, modele
+from vues.commun import (CLASSES_COULEURS, depot, exiger, graphique_facteurs, modele,
+                         modele_nouveau_client)
 
 u = exiger("evaluation")
 st.title("Nouvelle évaluation")
 st.caption(
     "Saisissez les informations disponibles **avant** la décision. Laissez vide une "
-    "information inconnue : le dossier partira en examen manuel, sans être pénalisé."
+    "information inconnue : le dossier partira en examen manuel, sans être pénalisé. "
+    "Pour un premier crédit (0 échéance passée), le score est calculé sans historique."
 )
 
 
@@ -60,7 +62,8 @@ if envoye:
     try:
         zone = VILLES.get(ville, zone_choisie)
         ev = evaluer_demande(depot(), modele(), u, id_client, zone, montant, duree, objet, brutes,
-                             ville=None if ville == "Autre" else ville)
+                             ville=None if ville == "Autre" else ville,
+                             modele_nouveau_client=modele_nouveau_client())
     except ValueError as e:
         st.error(str(e))
         st.stop()
@@ -81,7 +84,13 @@ if envoye:
             f"<span style='color:{couleur}'>■</span> {ev['classe']}</div>",
             unsafe_allow_html=True,
         )
-        c3.metric("Recommandation de l'outil", ev["recommandation"])
+        # Texte libre plutôt que st.metric, qui tronque les valeurs longues (« Examen approf… »).
+        c3.markdown(
+            "<div style='font-size:0.9rem'>Recommandation de l'outil</div>"
+            f"<div style='font-size:1.6rem;font-weight:600;line-height:1.25;"
+            f"white-space:normal'>{ev['recommandation']}</div>",
+            unsafe_allow_html=True,
+        )
 
         st.subheader("Facteurs principaux")
         st.plotly_chart(graphique_facteurs(ev["facteurs"]), width="stretch")

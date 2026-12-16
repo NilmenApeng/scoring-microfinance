@@ -1,0 +1,61 @@
+@startuml donnees
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+hide circle
+hide methods
+skinparam linetype ortho
+entity "clients" as C {
+  * id_client : text <<PK>> (pseudonyme)
+  --
+  zone : text (urbaine | rurale)
+  ville : text
+  cree_le : timestamptz
+}
+entity "demandes" as D {
+  * id_demande : uuid <<PK>>
+  --
+  * id_client : text <<FK>>
+  montant : numeric (FCFA, > 0)
+  duree_mois : integer (> 0)
+  objet : text
+  agent : text
+  cree_le : timestamptz
+}
+entity "evaluations" as E {
+  * id_evaluation : uuid <<PK>>
+  --
+  * id_demande : uuid <<FK>>
+  statut : text (score | examen_manuel)
+  donnees_brutes : jsonb
+  indicateurs : jsonb
+  probabilite : double precision
+  classe : text (A à E)
+  recommandation : text
+  facteurs : jsonb
+  motif_examen : text
+  version_modele : text
+  agent : text
+  cree_le : timestamptz
+}
+entity "decisions" as X {
+  * id_decision : uuid <<PK>>
+  --
+  * id_evaluation : uuid <<FK>>
+  decision : text (accorde | refuse | complement)
+  motif : text (≥ 10 caractères)
+  utilisateur : text
+  cree_le : timestamptz
+}
+entity "journal" as J {
+  * id : bigint <<PK>>
+  --
+  horodatage : timestamptz
+  utilisateur : text
+  action : text
+  details : jsonb
+}
+C ||--o{ D
+D ||--o{ E
+E ||--o{ X
+@enduml
