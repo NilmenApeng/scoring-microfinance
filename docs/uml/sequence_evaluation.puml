@@ -1,0 +1,31 @@
+@startuml sequence_evaluation
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam sequenceMessageAlign center
+actor "Agent" as A
+participant "Page\nNouvelle évaluation\n(Streamlit)" as V
+participant "service\n.evaluer_demande()" as S
+participant "features\n.calculer_indicateurs()" as F
+participant "ModeleLogistique\n.scorer()" as M
+database "Dépôt\n(Supabase / SQLite)" as D
+A -> V : saisit la demande et les données brutes
+V -> S : evaluer_demande(utilisateur, client, demande, brutes)
+S -> S : vérifier le droit « evaluation »
+S -> D : créer client (si nouveau) et demande
+S -> F : calculer_indicateurs(brutes)
+F --> S : indicateurs, manquants, erreurs, avertissements
+alt dossier complet
+  S -> M : scorer(4 indicateurs) [modèle complet]
+  M --> S : probabilité, classe, facteurs, version
+else premier crédit (aucune échéance passée)
+  S -> M : scorer(3 indicateurs) [modèle « nouveau client »]
+  M --> S : probabilité, classe, facteurs, version
+else donnée manquante ou incohérente
+  S -> S : statut = examen_manuel, motif
+end
+S -> D : enregistrer l'évaluation (données, version du modèle)
+S -> D : journaliser(« evaluation »)
+S --> V : évaluation + avertissements
+V --> A : score, classe, recommandation, facteurs
+@enduml

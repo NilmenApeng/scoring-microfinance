@@ -15,7 +15,7 @@ if df.empty:
 c1, c2, c3 = st.columns(3)
 filtre_statut = c1.selectbox("Afficher", ["En attente de décision", "Tous", "Décidés"])
 recherche = c2.text_input("Client (identifiant)")
-classes = c3.multiselect("Classes", ["A", "B", "C", "D", "E"])
+classes = c3.multiselect("Classes", ["A", "B", "C", "D", "E"], placeholder="Toutes les classes")
 
 vue = df
 if filtre_statut == "En attente de décision":

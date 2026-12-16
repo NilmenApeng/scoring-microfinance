@@ -12,7 +12,8 @@ Le script :
 4. mesure AUC ROC (avec intervalle bootstrap à 95 %) et score de Brier sur le test ;
 5. audite les écarts entre zones (variable non utilisée par le modèle) ;
 6. exporte le modèle de production (régression logistique du scénario choisi) en JSON,
-   le jeu de données en CSV et un rapport Markdown.
+   ainsi qu'un modèle « nouveau client » sans l'indicateur de retards, pour les premiers
+   crédits, le jeu de données en CSV et un rapport Markdown.
 """
 
 from __future__ import annotations
@@ -37,6 +38,9 @@ from sklearn.preprocessing import StandardScaler
 from scoring import VARIABLES
 from scoring.modele import CLASSES
 from scoring.simulation import SCENARIOS, generer
+
+# Modèle « nouveau client » : sans historique de remboursement (premier crédit).
+VARIABLES_NOUVEAU_CLIENT = [v for v in VARIABLES if v != "retards"]
 
 RACINE = Path(__file__).resolve().parent
 N, N_TEST = 2000, 400
@@ -103,40 +107,61 @@ def evaluer_scenario(scenario: str, graine: int) -> tuple[dict, pd.DataFrame, di
              defaut_predit=("p", "mean"), taux_avis_favorable=("favorable", "mean"))
         .round(3)
     )
+    # Modèle « nouveau client » : mêmes données, sans l'indicateur de retards.
+    nc = modeles(graine)["Régression logistique"]
+    cv_nc = cross_val_score(nc, X_tr[VARIABLES_NOUVEAU_CLIENT], y_tr, cv=cv, scoring="roc_auc")
+    nc.fit(X_tr[VARIABLES_NOUVEAU_CLIENT], y_tr)
+    p_nc = nc.predict_proba(X_te[VARIABLES_NOUVEAU_CLIENT])[:, 1]
+    bas, haut = auc_bootstrap(y_te, p_nc, graine)
+    perf_nc = {
+        "auc_cv_moyenne": round(float(cv_nc.mean()), 3),
+        "auc_cv_ecart_type": round(float(cv_nc.std()), 3),
+        "auc_test": round(float(roc_auc_score(y_te, p_nc)), 3),
+        "auc_test_ic95": [round(bas, 3), round(haut, 3)],
+        "brier_test": round(float(brier_score_loss(y_te, p_nc)), 3),
+    }
     contexte = {
         "df": df, "modele": ajustes["Régression logistique"][0], "X_tr": X_tr,
+        "modele_nc": nc, "perf_nc": perf_nc,
         "taux_defaut": round(float(y.mean()), 3), "audit": audit,
     }
     return resultats, df, contexte
 
 
-def ajuster_production(scenario: str, graine: int) -> dict:
-    """Réentraîne seulement le modèle de production (utilisé par les tests de reproductibilité)."""
+def ajuster_production(scenario: str, graine: int, variables: list[str] = VARIABLES) -> dict:
+    """Réentraîne seulement un modèle logistique (utilisé par les tests de reproductibilité)."""
     df = generer(N, scenario, graine)
     X, y = df[VARIABLES], df["defaut"].to_numpy()
     X_tr, _, y_tr, _ = train_test_split(X, y, test_size=N_TEST, stratify=y, random_state=graine)
-    pipe = modeles(graine)["Régression logistique"].fit(X_tr, y_tr)
-    return exporter_modele(pipe, X_tr, scenario, graine, "")
+    pipe = modeles(graine)["Régression logistique"].fit(X_tr[variables], y_tr)
+    return exporter_modele(pipe, X_tr[variables], scenario, graine, "")
 
 
 def exporter_modele(pipe, X_tr: pd.DataFrame, scenario: str, graine: int, version: str) -> dict:
     scaler, lr = pipe.named_steps["standardscaler"], pipe.named_steps["logisticregression"]
+    variables = list(X_tr.columns)
     return {
         "version": version,
         "type": "regression_logistique",
         "scenario_simulation": scenario,
         "graine": graine,
-        "variables": VARIABLES,
+        "variables": variables,
         "standardisation": {
-            "moyennes": dict(zip(VARIABLES, map(float, scaler.mean_))),
-            "ecarts_types": dict(zip(VARIABLES, map(float, scaler.scale_))),
+            "moyennes": dict(zip(variables, map(float, scaler.mean_))),
+            "ecarts_types": dict(zip(variables, map(float, scaler.scale_))),
         },
-        "coefficients": dict(zip(VARIABLES, map(float, lr.coef_[0]))),
+        "coefficients": dict(zip(variables, map(float, lr.coef_[0]))),
         "constante": float(lr.intercept_[0]),
         "bornes_entrainement": {
-            v: [float(X_tr[v].min()), float(X_tr[v].max())] for v in VARIABLES
+            v: [float(X_tr[v].min()), float(X_tr[v].max())] for v in variables
         },
     }
+
+
+def version(modele: dict, prefixe: str, scenario: str, graine: int) -> str:
+    """Version déterministe : même graine + même scénario + mêmes bibliothèques = même version."""
+    empreinte = hashlib.sha256(json.dumps(modele["coefficients"], sort_keys=True).encode()).hexdigest()
+    return f"{prefixe}-{scenario}-g{graine}-{empreinte[:8]}"
 
 
 def tableau_md(resultats: dict) -> str:
@@ -169,15 +194,20 @@ def main() -> None:
             ctx_prod = ctx
 
     modele = exporter_modele(ctx_prod["modele"], ctx_prod["X_tr"], args.scenario, args.graine, "")
-    # Version déterministe : même graine + même scénario + mêmes bibliothèques = même version.
-    empreinte = hashlib.sha256(json.dumps(modele["coefficients"], sort_keys=True).encode()).hexdigest()
-    version = modele["version"] = f"logit-{args.scenario}-g{args.graine}-{empreinte[:8]}"
+    modele["version"] = version(modele, "logit", args.scenario, args.graine)
     modele["performances_test"] = tous[args.scenario]["modeles"]["Régression logistique"]
+
+    modele_nc = exporter_modele(ctx_prod["modele_nc"], ctx_prod["X_tr"][VARIABLES_NOUVEAU_CLIENT],
+                                args.scenario, args.graine, "")
+    modele_nc["version"] = version(modele_nc, "logit-nc", args.scenario, args.graine)
+    modele_nc["performances_test"] = ctx_prod["perf_nc"]
 
     (RACINE / "models").mkdir(exist_ok=True)
     (RACINE / "data").mkdir(exist_ok=True)
     (RACINE / "models" / "modele_production.json").write_text(
         json.dumps(modele, indent=2, ensure_ascii=False), encoding="utf-8")
+    (RACINE / "models" / "modele_nouveau_client.json").write_text(
+        json.dumps(modele_nc, indent=2, ensure_ascii=False), encoding="utf-8")
     ctx_prod["df"].to_csv(RACINE / "data" / f"donnees_simulees_{args.scenario}.csv", index=False)
 
     environnement = {
@@ -216,7 +246,15 @@ def main() -> None:
                      f"Taux de défaut simulé : {r['taux_defaut']:.1%}.", tableau_md(r["modeles"])]
     sections += [
         "## Choix du modèle de production", verdict,
-        f"Version : `{version}`.",
+        f"Version : `{modele['version']}`.",
+        "## Modèle « nouveau client » (premier crédit)",
+        "Un client sans prêt antérieur n'a pas d'indicateur de retards. Une seconde régression "
+        "logistique, entraînée sur les mêmes dossiers sans cet indicateur, le score à partir des "
+        "seules données Mobile Money, épargne et charge de dette.",
+        tableau_md({"Régression logistique sans retards": ctx_prod["perf_nc"],
+                    "Régression logistique complète": prod["Régression logistique"]}),
+        f"Version : `{modele_nc['version']}`. Limite : il est entraîné sur des clients qui ont "
+        "un historique ; de vrais primo-emprunteurs peuvent avoir un profil différent.",
         "## Audit d'équité par zone (modèle de production, jeu de test)",
         "La zone n'est pas une variable du modèle. Des écarts peuvent tout de même apparaître "
         "par des variables corrélées (ici, la régularité des flux).",

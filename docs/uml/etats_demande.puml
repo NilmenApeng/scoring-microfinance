@@ -1,0 +1,24 @@
+@startuml etats_demande
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+[*] --> Saisie
+Saisie --> Controle : soumission
+Controle --> ExamenManuel : donnée manquante\nou incohérente
+Controle --> Scoree : données complètes\nou premier crédit
+state "Contrôle des données" as Controle
+state "Examen manuel" as ExamenManuel
+state "Scorée" as Scoree : probabilité, classe A–E,\nfacteurs, version du modèle
+state "En attente de décision" as Attente
+ExamenManuel --> Attente
+Scoree --> Attente
+Attente --> Accordee : décision motivée\n(instance habilitée)
+Attente --> Refusee : décision motivée
+Attente --> Complement : décision motivée
+state "Accordée" as Accordee
+state "Refusée" as Refusee
+state "Complément demandé" as Complement
+Complement --> Saisie : nouvelle évaluation\navec les pièces reçues
+Accordee --> [*]
+Refusee --> [*]
+@enduml
