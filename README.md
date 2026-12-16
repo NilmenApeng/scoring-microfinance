@@ -76,7 +76,24 @@ et comptes `demo-agent`, `demo-comite`, `demo-admin` (mot de passe `demo`).
 
 Pour remplir la base avec des dossiers de démonstration, voir `seed/README.md`.
 
-## Déploiement : Supabase + Streamlit Community Cloud
+## Démo publique sur Streamlit Community Cloud (sans Supabase)
+
+Pour une démonstration sur données fictives, aucun secret n'est nécessaire :
+
+1. Sur [share.streamlit.io](https://share.streamlit.io), connectez-vous avec GitHub (autorisez
+   l'accès aux dépôts privés si le dépôt est privé).
+2. *Create app* > *Deploy a public app from GitHub* : ce dépôt, branche `main`, fichier `app.py`.
+   Dans *Advanced settings*, choisissez Python 3.12 et laissez *Secrets* vide.
+3. Une fois l'app lancée : *Share* > *Make this app public* (une app issue d'un dépôt privé est
+   privée par défaut).
+
+Sans secrets, l'app utilise une base SQLite locale remplie automatiquement au démarrage avec
+les données fictives (`seed/donnees_demo.json`) et passe en mode démo (comptes `demo-agent`,
+`demo-comite`, `demo-admin`, mot de passe `demo`). La base repart des données fictives à chaque
+redémarrage du serveur : ce que saisissent les visiteurs n'est pas conservé. Ne saisissez
+jamais de vraies données clients dans cette démo.
+
+## Déploiement avec de vraies données : Supabase + Streamlit Community Cloud
 
 1. **Supabase** : créez un projet, puis *SQL Editor* > collez `supabase/schema.sql` > *Run*.
    Récupérez l'URL du projet et la clé `service_role` (*Project Settings* > *API*).

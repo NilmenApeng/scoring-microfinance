@@ -1,2 +1,5 @@
 -r requirements.txt
+# Entraînement et analyses (python train.py, analyses/) ; l'app lit le modèle en JSON
+scikit-learn>=1.5
+tabulate>=0.9
 pytest>=8
