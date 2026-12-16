@@ -1,0 +1,5106 @@
+{
+ "meta": {
+  "graine": 2026,
+  "avertissement": "Données entièrement fictives, générées aléatoirement.",
+  "agents": [
+   "agent-koffi",
+   "agent-aya",
+   "agent-moussa"
+  ],
+  "comite": [
+   "comite-1"
+  ]
+ },
+ "clients": [
+  {
+   "id_client": "DEMO-0001",
+   "ville": "Korhogo",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0002",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0003",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0004",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0005",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0006",
+   "ville": "Divo",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0007",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0008",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0009",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "profil": "atypique"
+  },
+  {
+   "id_client": "DEMO-0010",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0011",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0012",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0013",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0014",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0015",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0016",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0017",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0018",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0019",
+   "ville": "Ferkessédougou",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0020",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0021",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0022",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0023",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0024",
+   "ville": "Bouaflé",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0025",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0026",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0027",
+   "ville": "Divo",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0028",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "atypique"
+  },
+  {
+   "id_client": "DEMO-0029",
+   "ville": "Issia",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0030",
+   "ville": "Issia",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0031",
+   "ville": "Bouaflé",
+   "zone": "rurale",
+   "profil": "atypique"
+  },
+  {
+   "id_client": "DEMO-0032",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0033",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0034",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "profil": "atypique"
+  },
+  {
+   "id_client": "DEMO-0035",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0036",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0037",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0038",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "profil": "atypique"
+  },
+  {
+   "id_client": "DEMO-0039",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0040",
+   "ville": "Issia",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0041",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0042",
+   "ville": "Korhogo",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0043",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0044",
+   "ville": "Ferkessédougou",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0045",
+   "ville": "Bouaflé",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0046",
+   "ville": "Issia",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0047",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0048",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0049",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0050",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0051",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0052",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0053",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0054",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0055",
+   "ville": "Divo",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0056",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0057",
+   "ville": "Divo",
+   "zone": "rurale",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0058",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0059",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0060",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0061",
+   "ville": "Korhogo",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0062",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0063",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0064",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0065",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0066",
+   "ville": "Méagui",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0067",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0068",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0069",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0070",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0071",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0072",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0073",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0074",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0075",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0076",
+   "ville": "Méagui",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0077",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0078",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0079",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0080",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0081",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0082",
+   "ville": "Issia",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0083",
+   "ville": "Divo",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0084",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0085",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "profil": "atypique"
+  },
+  {
+   "id_client": "DEMO-0086",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0087",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "profil": "atypique"
+  },
+  {
+   "id_client": "DEMO-0088",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0089",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0090",
+   "ville": "Man",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0091",
+   "ville": "Divo",
+   "zone": "rurale",
+   "profil": "atypique"
+  },
+  {
+   "id_client": "DEMO-0092",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0093",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0094",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0095",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0096",
+   "ville": "Ferkessédougou",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0097",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0098",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0099",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0100",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0101",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0102",
+   "ville": "Divo",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0103",
+   "ville": "Divo",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0104",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0105",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0106",
+   "ville": "Bouaflé",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0107",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0108",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0109",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0110",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0111",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0112",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0113",
+   "ville": "Man",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0114",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "risque"
+  },
+  {
+   "id_client": "DEMO-0115",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0116",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0117",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0118",
+   "ville": "Divo",
+   "zone": "rurale",
+   "profil": "moyen"
+  },
+  {
+   "id_client": "DEMO-0119",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "profil": "bon"
+  },
+  {
+   "id_client": "DEMO-0120",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "profil": "bon"
+  }
+ ],
+ "demandes": [
+  {
+   "id_client": "DEMO-0011",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 550000,
+   "duree_mois": 18,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 176.125,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 4,
+    "echeances_total": 20,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 115000,
+    "charges_mensuelles": 72000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0074",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 675000,
+   "duree_mois": 6,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-aya",
+   "jours_avant": 174.94,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 10,
+    "echeances_total": 11,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 225000,
+    "charges_mensuelles": 35000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0050",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 350000,
+   "duree_mois": 12,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-moussa",
+   "jours_avant": 171.919,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 2,
+    "echeances_total": 36,
+    "echeances_en_retard": 11,
+    "revenu_mensuel": 90000,
+    "charges_mensuelles": 82000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0031",
+   "ville": "Bouaflé",
+   "zone": "rurale",
+   "montant": 675000,
+   "duree_mois": 6,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-moussa",
+   "jours_avant": 169.969,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 4,
+    "echeances_total": 6,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 130000,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "incohérence : retards supérieurs aux échéances"
+  },
+  {
+   "id_client": "DEMO-0041",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 500000,
+   "duree_mois": 24,
+   "objet": "Restauration / maquis",
+   "agent": "agent-aya",
+   "jours_avant": 166.702,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 11,
+    "echeances_total": 12,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 100000,
+    "charges_mensuelles": 23000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0045",
+   "ville": "Bouaflé",
+   "zone": "rurale",
+   "montant": 200000,
+   "duree_mois": 12,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 164.892,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 5,
+    "echeances_total": 15,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 75000,
+    "charges_mensuelles": 17000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0061",
+   "ville": "Korhogo",
+   "zone": "urbaine",
+   "montant": 300000,
+   "duree_mois": 6,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-aya",
+   "jours_avant": 164.114,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 14,
+    "mois_avec_epargne": 6,
+    "echeances_total": 30,
+    "echeances_en_retard": 10,
+    "revenu_mensuel": 115000,
+    "charges_mensuelles": 87000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0109",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 525000,
+   "duree_mois": 12,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 162.567,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 3,
+    "echeances_total": 23,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 125000,
+    "charges_mensuelles": 91000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0101",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 950000,
+   "duree_mois": 3,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 160.754,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 4,
+    "echeances_total": 25,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 305000,
+    "charges_mensuelles": 137000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0096",
+   "ville": "Ferkessédougou",
+   "zone": "rurale",
+   "montant": 250000,
+   "duree_mois": 24,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 160.724,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 8,
+    "echeances_total": 25,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 85000,
+    "charges_mensuelles": 20000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0080",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1075000,
+   "duree_mois": 6,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-koffi",
+   "jours_avant": 160.168,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 15,
+    "mois_avec_epargne": 15,
+    "echeances_total": 24,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 460000,
+    "charges_mensuelles": 70000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0088",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 125000,
+   "duree_mois": 3,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-koffi",
+   "jours_avant": 159.362,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 8,
+    "echeances_total": 15,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 60000,
+    "charges_mensuelles": 21000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0082",
+   "ville": "Issia",
+   "zone": "rurale",
+   "montant": 1025000,
+   "duree_mois": 6,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-moussa",
+   "jours_avant": 159.084,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 24,
+    "mois_avec_epargne": 21,
+    "echeances_total": 27,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 305000,
+    "charges_mensuelles": 94000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0059",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 325000,
+   "duree_mois": 24,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-koffi",
+   "jours_avant": 158.202,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 10,
+    "echeances_total": 30,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 55000,
+    "charges_mensuelles": 22000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0024",
+   "ville": "Bouaflé",
+   "zone": "rurale",
+   "montant": 150000,
+   "duree_mois": 12,
+   "objet": "Couture / coiffure",
+   "agent": "agent-koffi",
+   "jours_avant": 157.474,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 4,
+    "mois_avec_epargne": 3,
+    "echeances_total": 27,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 40000,
+    "charges_mensuelles": 22000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0037",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 475000,
+   "duree_mois": 24,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-koffi",
+   "jours_avant": 156.691,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 7,
+    "echeances_total": 16,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 265000,
+    "charges_mensuelles": 125000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0056",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "montant": 325000,
+   "duree_mois": 3,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-aya",
+   "jours_avant": 155.236,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 6,
+    "echeances_total": 3,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 60000,
+    "charges_mensuelles": 48000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0063",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 300000,
+   "duree_mois": 24,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-aya",
+   "jours_avant": 155.05,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 16,
+    "mois_avec_epargne": 14,
+    "echeances_total": 23,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 185000,
+    "charges_mensuelles": 150000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0008",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "montant": 525000,
+   "duree_mois": 6,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-moussa",
+   "jours_avant": 153.134,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 5,
+    "echeances_total": 3,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 185000,
+    "charges_mensuelles": 111000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0062",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 675000,
+   "duree_mois": 18,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 152.144,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 17,
+    "mois_avec_epargne": 7,
+    "echeances_total": 11,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 245000,
+    "charges_mensuelles": 116000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0099",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "montant": 400000,
+   "duree_mois": 6,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-moussa",
+   "jours_avant": 151.352,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 20,
+    "mois_avec_epargne": 16,
+    "echeances_total": 14,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 130000,
+    "charges_mensuelles": 33000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0020",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 225000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 150.431,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 23,
+    "mois_avec_epargne": 21,
+    "echeances_total": 14,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 85000,
+    "charges_mensuelles": 38000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0090",
+   "ville": "Man",
+   "zone": "urbaine",
+   "montant": 1450000,
+   "duree_mois": 6,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-koffi",
+   "jours_avant": 149.362,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 5,
+    "echeances_total": 22,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 245000,
+    "charges_mensuelles": 264000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0027",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 550000,
+   "duree_mois": 12,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-aya",
+   "jours_avant": 149.025,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 24,
+    "mois_avec_epargne": 21,
+    "echeances_total": 32,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 240000,
+    "charges_mensuelles": 95000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0015",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 325000,
+   "duree_mois": 6,
+   "objet": "Restauration / maquis",
+   "agent": "agent-aya",
+   "jours_avant": 148.428,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 2,
+    "echeances_total": 35,
+    "echeances_en_retard": 11,
+    "revenu_mensuel": 200000,
+    "charges_mensuelles": 206000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0007",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 250000,
+   "duree_mois": 6,
+   "objet": "Restauration / maquis",
+   "agent": "agent-moussa",
+   "jours_avant": 148.203,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 6,
+    "echeances_total": 16,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 90000,
+    "charges_mensuelles": 88000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0042",
+   "ville": "Korhogo",
+   "zone": "urbaine",
+   "montant": 800000,
+   "duree_mois": 12,
+   "objet": "Restauration / maquis",
+   "agent": "agent-moussa",
+   "jours_avant": 147.717,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 7,
+    "echeances_total": 27,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 435000,
+    "charges_mensuelles": 314000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0076",
+   "ville": "Méagui",
+   "zone": "rurale",
+   "montant": 300000,
+   "duree_mois": 18,
+   "objet": "Couture / coiffure",
+   "agent": "agent-moussa",
+   "jours_avant": 147.543,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 15,
+    "mois_avec_epargne": 11,
+    "echeances_total": 26,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 130000,
+    "charges_mensuelles": 38000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0009",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "montant": 200000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 147.329,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 2,
+    "echeances_total": 0,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 120000,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "premier crédit, pas d'historique de remboursement"
+  },
+  {
+   "id_client": "DEMO-0085",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 600000,
+   "duree_mois": 18,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 146.843,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 4,
+    "echeances_total": 12,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": null,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "revenu mensuel non renseigné"
+  },
+  {
+   "id_client": "DEMO-0032",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 400000,
+   "duree_mois": 6,
+   "objet": "Restauration / maquis",
+   "agent": "agent-moussa",
+   "jours_avant": 146.624,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 4,
+    "echeances_total": 3,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 150000,
+    "charges_mensuelles": 127000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0014",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 300000,
+   "duree_mois": 9,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 146.24,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 14,
+    "mois_avec_epargne": 12,
+    "echeances_total": 8,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 110000,
+    "charges_mensuelles": 42000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0055",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 450000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 145.545,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 4,
+    "echeances_total": 23,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 90000,
+    "charges_mensuelles": 18000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0048",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 225000,
+   "duree_mois": 18,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-koffi",
+   "jours_avant": 144.756,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 2,
+    "echeances_total": 20,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 150000,
+    "charges_mensuelles": 103000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0120",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 375000,
+   "duree_mois": 3,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-koffi",
+   "jours_avant": 144.179,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 7,
+    "echeances_total": 34,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 145000,
+    "charges_mensuelles": 49000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0013",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 350000,
+   "duree_mois": 12,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-moussa",
+   "jours_avant": 143.693,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 6,
+    "echeances_total": 13,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 110000,
+    "charges_mensuelles": 88000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0010",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "montant": 250000,
+   "duree_mois": 3,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-moussa",
+   "jours_avant": 143.192,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 8,
+    "mois_avec_epargne": 3,
+    "echeances_total": 24,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 145000,
+    "charges_mensuelles": 97000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0030",
+   "ville": "Issia",
+   "zone": "rurale",
+   "montant": 325000,
+   "duree_mois": 3,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-moussa",
+   "jours_avant": 139.387,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 14,
+    "mois_avec_epargne": 7,
+    "echeances_total": 33,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 100000,
+    "charges_mensuelles": 55000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0026",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 525000,
+   "duree_mois": 6,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-aya",
+   "jours_avant": 139.368,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 4,
+    "mois_avec_epargne": 3,
+    "echeances_total": 34,
+    "echeances_en_retard": 14,
+    "revenu_mensuel": 100000,
+    "charges_mensuelles": 90000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0012",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 400000,
+   "duree_mois": 6,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-koffi",
+   "jours_avant": 139.141,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 23,
+    "mois_avec_epargne": 15,
+    "echeances_total": 20,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 205000,
+    "charges_mensuelles": 68000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0003",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 100000,
+   "duree_mois": 9,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 138.647,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 6,
+    "echeances_total": 20,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 50000,
+    "charges_mensuelles": 11000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0052",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 700000,
+   "duree_mois": 6,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-aya",
+   "jours_avant": 138.149,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 7,
+    "echeances_total": 26,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 235000,
+    "charges_mensuelles": 112000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0083",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 375000,
+   "duree_mois": 12,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 138.147,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 8,
+    "mois_avec_epargne": 4,
+    "echeances_total": 31,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 130000,
+    "charges_mensuelles": 60000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0084",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 400000,
+   "duree_mois": 9,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-moussa",
+   "jours_avant": 137.52,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 5,
+    "echeances_total": 8,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 70000,
+    "charges_mensuelles": 33000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0106",
+   "ville": "Bouaflé",
+   "zone": "rurale",
+   "montant": 175000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 137.458,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 7,
+    "echeances_total": 18,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 90000,
+    "charges_mensuelles": 21000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0068",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 575000,
+   "duree_mois": 12,
+   "objet": "Restauration / maquis",
+   "agent": "agent-aya",
+   "jours_avant": 135.495,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 10,
+    "echeances_total": 24,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 210000,
+    "charges_mensuelles": 48000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0103",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 975000,
+   "duree_mois": 18,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-moussa",
+   "jours_avant": 135.29,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 5,
+    "echeances_total": 35,
+    "echeances_en_retard": 11,
+    "revenu_mensuel": 205000,
+    "charges_mensuelles": 94000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0054",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 400000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 129.703,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 24,
+    "mois_avec_epargne": 22,
+    "echeances_total": 31,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 220000,
+    "charges_mensuelles": 38000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0087",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "montant": 675000,
+   "duree_mois": 12,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-koffi",
+   "jours_avant": 128.972,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 4,
+    "echeances_total": 6,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 115000,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "incohérence : retards supérieurs aux échéances"
+  },
+  {
+   "id_client": "DEMO-0070",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 700000,
+   "duree_mois": 18,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-koffi",
+   "jours_avant": 128.331,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 3,
+    "echeances_total": 34,
+    "echeances_en_retard": 9,
+    "revenu_mensuel": 235000,
+    "charges_mensuelles": 138000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0066",
+   "ville": "Méagui",
+   "zone": "rurale",
+   "montant": 350000,
+   "duree_mois": 24,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 126.827,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 8,
+    "mois_avec_epargne": 5,
+    "echeances_total": 23,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 65000,
+    "charges_mensuelles": 42000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0119",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 450000,
+   "duree_mois": 6,
+   "objet": "Couture / coiffure",
+   "agent": "agent-moussa",
+   "jours_avant": 126.649,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 10,
+    "echeances_total": 5,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 165000,
+    "charges_mensuelles": 69000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0004",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 150000,
+   "duree_mois": 3,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 126.278,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 5,
+    "echeances_total": 4,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 65000,
+    "charges_mensuelles": 20000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0051",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 225000,
+   "duree_mois": 9,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-moussa",
+   "jours_avant": 124.654,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 5,
+    "echeances_total": 15,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 50000,
+    "charges_mensuelles": 36000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0118",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 100000,
+   "duree_mois": 6,
+   "objet": "Restauration / maquis",
+   "agent": "agent-koffi",
+   "jours_avant": 124.239,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 8,
+    "mois_avec_epargne": 7,
+    "echeances_total": 17,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 55000,
+    "charges_mensuelles": 40000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0117",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 675000,
+   "duree_mois": 6,
+   "objet": "Restauration / maquis",
+   "agent": "agent-koffi",
+   "jours_avant": 123.376,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 5,
+    "echeances_total": 16,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 165000,
+    "charges_mensuelles": 124000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0102",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 125000,
+   "duree_mois": 24,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 123.288,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 6,
+    "echeances_total": 34,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 55000,
+    "charges_mensuelles": 30000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0023",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "montant": 550000,
+   "duree_mois": 9,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-koffi",
+   "jours_avant": 121.869,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 4,
+    "echeances_total": 21,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 110000,
+    "charges_mensuelles": 87000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0071",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "montant": 700000,
+   "duree_mois": 18,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-moussa",
+   "jours_avant": 121.672,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 14,
+    "mois_avec_epargne": 15,
+    "echeances_total": 26,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 220000,
+    "charges_mensuelles": 87000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0046",
+   "ville": "Issia",
+   "zone": "rurale",
+   "montant": 150000,
+   "duree_mois": 6,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-koffi",
+   "jours_avant": 121.242,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 13,
+    "mois_avec_epargne": 5,
+    "echeances_total": 26,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 50000,
+    "charges_mensuelles": 29000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0016",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 225000,
+   "duree_mois": 9,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-koffi",
+   "jours_avant": 121.202,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 10,
+    "echeances_total": 5,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 70000,
+    "charges_mensuelles": 27000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0078",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1150000,
+   "duree_mois": 12,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-aya",
+   "jours_avant": 121.036,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 8,
+    "echeances_total": 17,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 190000,
+    "charges_mensuelles": 57000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0113",
+   "ville": "Man",
+   "zone": "urbaine",
+   "montant": 2100000,
+   "duree_mois": 9,
+   "objet": "Restauration / maquis",
+   "agent": "agent-moussa",
+   "jours_avant": 120.697,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 6,
+    "echeances_total": 35,
+    "echeances_en_retard": 9,
+    "revenu_mensuel": 390000,
+    "charges_mensuelles": 235000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0108",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 425000,
+   "duree_mois": 6,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-koffi",
+   "jours_avant": 119.567,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 8,
+    "echeances_total": 34,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 175000,
+    "charges_mensuelles": 66000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0094",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 450000,
+   "duree_mois": 12,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-aya",
+   "jours_avant": 118.884,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 10,
+    "echeances_total": 3,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 155000,
+    "charges_mensuelles": 64000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0114",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 250000,
+   "duree_mois": 6,
+   "objet": "Couture / coiffure",
+   "agent": "agent-koffi",
+   "jours_avant": 117.564,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 0,
+    "echeances_total": 26,
+    "echeances_en_retard": 13,
+    "revenu_mensuel": 105000,
+    "charges_mensuelles": 87000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0021",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "montant": 1000000,
+   "duree_mois": 3,
+   "objet": "Couture / coiffure",
+   "agent": "agent-moussa",
+   "jours_avant": 114.342,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 9,
+    "echeances_total": 31,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 190000,
+    "charges_mensuelles": 75000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0017",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 1225000,
+   "duree_mois": 6,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-moussa",
+   "jours_avant": 113.046,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 15,
+    "mois_avec_epargne": 11,
+    "echeances_total": 23,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 215000,
+    "charges_mensuelles": 37000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0116",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 425000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 112.545,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 15,
+    "mois_avec_epargne": 11,
+    "echeances_total": 16,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 210000,
+    "charges_mensuelles": 33000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0011",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 125000,
+   "duree_mois": 6,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 112.151,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 3,
+    "echeances_total": 20,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 50000,
+    "charges_mensuelles": 33000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0079",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "montant": 450000,
+   "duree_mois": 3,
+   "objet": "Restauration / maquis",
+   "agent": "agent-moussa",
+   "jours_avant": 111.801,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 4,
+    "echeances_total": 16,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 125000,
+    "charges_mensuelles": 147000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0092",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 725000,
+   "duree_mois": 24,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-moussa",
+   "jours_avant": 108.94,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 13,
+    "mois_avec_epargne": 9,
+    "echeances_total": 15,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 125000,
+    "charges_mensuelles": 66000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0025",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 150000,
+   "duree_mois": 24,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-aya",
+   "jours_avant": 108.067,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 8,
+    "echeances_total": 16,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 40000,
+    "charges_mensuelles": 11000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0111",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 775000,
+   "duree_mois": 6,
+   "objet": "Restauration / maquis",
+   "agent": "agent-aya",
+   "jours_avant": 107.837,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 1,
+    "echeances_total": 34,
+    "echeances_en_retard": 9,
+    "revenu_mensuel": 265000,
+    "charges_mensuelles": 269000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0086",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 350000,
+   "duree_mois": 3,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-moussa",
+   "jours_avant": 107.73,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 4,
+    "mois_avec_epargne": 3,
+    "echeances_total": 21,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 110000,
+    "charges_mensuelles": 84000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0075",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 550000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 105.62,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 8,
+    "echeances_total": 17,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 235000,
+    "charges_mensuelles": 83000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0022",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "montant": 1075000,
+   "duree_mois": 12,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-koffi",
+   "jours_avant": 105.567,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 4,
+    "mois_avec_epargne": 4,
+    "echeances_total": 36,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 270000,
+    "charges_mensuelles": 185000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0059",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 275000,
+   "duree_mois": 6,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-moussa",
+   "jours_avant": 105.009,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 8,
+    "echeances_total": 5,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 115000,
+    "charges_mensuelles": 43000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0089",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 625000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 104.66,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 4,
+    "mois_avec_epargne": 4,
+    "echeances_total": 14,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 290000,
+    "charges_mensuelles": 304000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0061",
+   "ville": "Korhogo",
+   "zone": "urbaine",
+   "montant": 1100000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 103.196,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 3,
+    "echeances_total": 20,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 195000,
+    "charges_mensuelles": 144000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0034",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "montant": 475000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 102.723,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 4,
+    "echeances_total": 12,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": null,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "revenu mensuel non renseigné"
+  },
+  {
+   "id_client": "DEMO-0056",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "montant": 250000,
+   "duree_mois": 9,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 102.213,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 1,
+    "echeances_total": 24,
+    "echeances_en_retard": 13,
+    "revenu_mensuel": 95000,
+    "charges_mensuelles": 99000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0072",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "montant": 375000,
+   "duree_mois": 24,
+   "objet": "Couture / coiffure",
+   "agent": "agent-koffi",
+   "jours_avant": 101.03,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 3,
+    "echeances_total": 34,
+    "echeances_en_retard": 18,
+    "revenu_mensuel": 190000,
+    "charges_mensuelles": 192000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0038",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 425000,
+   "duree_mois": 12,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-aya",
+   "jours_avant": 100.666,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 2,
+    "echeances_total": 0,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 135000,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "premier crédit, pas d'historique de remboursement"
+  },
+  {
+   "id_client": "DEMO-0088",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 300000,
+   "duree_mois": 6,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 99.91,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 16,
+    "mois_avec_epargne": 12,
+    "echeances_total": 33,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 75000,
+    "charges_mensuelles": 21000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0096",
+   "ville": "Ferkessédougou",
+   "zone": "rurale",
+   "montant": 550000,
+   "duree_mois": 12,
+   "objet": "Couture / coiffure",
+   "agent": "agent-aya",
+   "jours_avant": 99.617,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 16,
+    "mois_avec_epargne": 13,
+    "echeances_total": 8,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 170000,
+    "charges_mensuelles": 82000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0050",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 750000,
+   "duree_mois": 6,
+   "objet": "Couture / coiffure",
+   "agent": "agent-moussa",
+   "jours_avant": 98.507,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 4,
+    "mois_avec_epargne": 1,
+    "echeances_total": 21,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 165000,
+    "charges_mensuelles": 192000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0112",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 350000,
+   "duree_mois": 12,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-koffi",
+   "jours_avant": 96.346,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 10,
+    "echeances_total": 29,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 70000,
+    "charges_mensuelles": 25000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0062",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 275000,
+   "duree_mois": 18,
+   "objet": "Restauration / maquis",
+   "agent": "agent-moussa",
+   "jours_avant": 96.325,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 5,
+    "echeances_total": 8,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 75000,
+    "charges_mensuelles": 39000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0048",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 925000,
+   "duree_mois": 3,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 96.169,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 2,
+    "echeances_total": 30,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 155000,
+    "charges_mensuelles": 79000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0101",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1025000,
+   "duree_mois": 3,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 95.72,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 5,
+    "echeances_total": 13,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 195000,
+    "charges_mensuelles": 56000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0082",
+   "ville": "Issia",
+   "zone": "rurale",
+   "montant": 375000,
+   "duree_mois": 12,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-koffi",
+   "jours_avant": 95.241,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 7,
+    "echeances_total": 6,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 140000,
+    "charges_mensuelles": 60000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0107",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "montant": 675000,
+   "duree_mois": 12,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-moussa",
+   "jours_avant": 94.528,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 3,
+    "echeances_total": 35,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 200000,
+    "charges_mensuelles": 157000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0040",
+   "ville": "Issia",
+   "zone": "rurale",
+   "montant": 400000,
+   "duree_mois": 18,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 94.467,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 6,
+    "echeances_total": 18,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 90000,
+    "charges_mensuelles": 65000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0049",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 500000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 94.363,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 8,
+    "echeances_total": 5,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 220000,
+    "charges_mensuelles": 56000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0037",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1300000,
+   "duree_mois": 12,
+   "objet": "Couture / coiffure",
+   "agent": "agent-aya",
+   "jours_avant": 93.914,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 4,
+    "mois_avec_epargne": 2,
+    "echeances_total": 28,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 235000,
+    "charges_mensuelles": 171000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0115",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 425000,
+   "duree_mois": 3,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 93.496,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 9,
+    "echeances_total": 9,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 155000,
+    "charges_mensuelles": 38000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0014",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1200000,
+   "duree_mois": 9,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-koffi",
+   "jours_avant": 90.793,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 10,
+    "echeances_total": 25,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 220000,
+    "charges_mensuelles": 62000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0097",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 625000,
+   "duree_mois": 9,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-koffi",
+   "jours_avant": 89.669,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 16,
+    "mois_avec_epargne": 14,
+    "echeances_total": 28,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 165000,
+    "charges_mensuelles": 126000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0006",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 425000,
+   "duree_mois": 12,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-moussa",
+   "jours_avant": 89.123,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 16,
+    "mois_avec_epargne": 13,
+    "echeances_total": 28,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 155000,
+    "charges_mensuelles": 33000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0042",
+   "ville": "Korhogo",
+   "zone": "urbaine",
+   "montant": 1200000,
+   "duree_mois": 12,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 89.04,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 7,
+    "echeances_total": 25,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 325000,
+    "charges_mensuelles": 240000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0057",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 425000,
+   "duree_mois": 3,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-moussa",
+   "jours_avant": 88.168,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 2,
+    "mois_avec_epargne": 1,
+    "echeances_total": 3,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 170000,
+    "charges_mensuelles": 180000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0076",
+   "ville": "Méagui",
+   "zone": "rurale",
+   "montant": 475000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 87.935,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 14,
+    "mois_avec_epargne": 14,
+    "echeances_total": 16,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 135000,
+    "charges_mensuelles": 40000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0007",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 850000,
+   "duree_mois": 24,
+   "objet": "Couture / coiffure",
+   "agent": "agent-moussa",
+   "jours_avant": 87.767,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 1,
+    "echeances_total": 16,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 195000,
+    "charges_mensuelles": 185000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0106",
+   "ville": "Bouaflé",
+   "zone": "rurale",
+   "montant": 475000,
+   "duree_mois": 18,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-aya",
+   "jours_avant": 87.709,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 10,
+    "echeances_total": 32,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 100000,
+    "charges_mensuelles": 37000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0055",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 225000,
+   "duree_mois": 12,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-aya",
+   "jours_avant": 87.513,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 8,
+    "echeances_total": 11,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 65000,
+    "charges_mensuelles": 14000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0073",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 425000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 85.397,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 23,
+    "mois_avec_epargne": 18,
+    "echeances_total": 13,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 125000,
+    "charges_mensuelles": 55000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0067",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 450000,
+   "duree_mois": 3,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-moussa",
+   "jours_avant": 85.148,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 7,
+    "echeances_total": 18,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 150000,
+    "charges_mensuelles": 58000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0032",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 1625000,
+   "duree_mois": 24,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 84.68,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 5,
+    "echeances_total": 6,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 300000,
+    "charges_mensuelles": 198000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0010",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "montant": 250000,
+   "duree_mois": 24,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 83.79,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 2,
+    "echeances_total": 17,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 50000,
+    "charges_mensuelles": 31000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0030",
+   "ville": "Issia",
+   "zone": "rurale",
+   "montant": 750000,
+   "duree_mois": 24,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-moussa",
+   "jours_avant": 83.658,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 7,
+    "echeances_total": 35,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 150000,
+    "charges_mensuelles": 98000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0015",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1100000,
+   "duree_mois": 3,
+   "objet": "Couture / coiffure",
+   "agent": "agent-aya",
+   "jours_avant": 83.457,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 3,
+    "echeances_total": 17,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 225000,
+    "charges_mensuelles": 175000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0052",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 700000,
+   "duree_mois": 12,
+   "objet": "Couture / coiffure",
+   "agent": "agent-moussa",
+   "jours_avant": 82.814,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 4,
+    "echeances_total": 22,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 140000,
+    "charges_mensuelles": 31000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0090",
+   "ville": "Man",
+   "zone": "urbaine",
+   "montant": 625000,
+   "duree_mois": 12,
+   "objet": "Couture / coiffure",
+   "agent": "agent-aya",
+   "jours_avant": 82.644,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 2,
+    "mois_avec_epargne": 1,
+    "echeances_total": 33,
+    "echeances_en_retard": 9,
+    "revenu_mensuel": 135000,
+    "charges_mensuelles": 138000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0013",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 300000,
+   "duree_mois": 6,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 81.787,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 14,
+    "mois_avec_epargne": 10,
+    "echeances_total": 31,
+    "echeances_en_retard": 10,
+    "revenu_mensuel": 135000,
+    "charges_mensuelles": 110000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0085",
+   "ville": "San-Pédro",
+   "zone": "urbaine",
+   "montant": 1000000,
+   "duree_mois": 24,
+   "objet": "Restauration / maquis",
+   "agent": "agent-aya",
+   "jours_avant": 81.577,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 4,
+    "echeances_total": 0,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 205000,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "premier crédit, pas d'historique de remboursement"
+  },
+  {
+   "id_client": "DEMO-0027",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 650000,
+   "duree_mois": 12,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-koffi",
+   "jours_avant": 81.119,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 9,
+    "echeances_total": 10,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 130000,
+    "charges_mensuelles": 37000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0047",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 975000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 80.793,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 9,
+    "echeances_total": 3,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 245000,
+    "charges_mensuelles": 156000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0001",
+   "ville": "Korhogo",
+   "zone": "urbaine",
+   "montant": 275000,
+   "duree_mois": 18,
+   "objet": "Couture / coiffure",
+   "agent": "agent-moussa",
+   "jours_avant": 80.569,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 3,
+    "echeances_total": 11,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 105000,
+    "charges_mensuelles": 122000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0083",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 300000,
+   "duree_mois": 12,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 80.41,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 5,
+    "echeances_total": 9,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 90000,
+    "charges_mensuelles": 53000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0120",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 375000,
+   "duree_mois": 3,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-koffi",
+   "jours_avant": 79.913,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 7,
+    "echeances_total": 23,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 135000,
+    "charges_mensuelles": 41000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0009",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "montant": 175000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 79.764,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 2,
+    "echeances_total": 6,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 80000,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "incohérence : retards supérieurs aux échéances"
+  },
+  {
+   "id_client": "DEMO-0087",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "montant": 425000,
+   "duree_mois": 9,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 79.584,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 4,
+    "echeances_total": 12,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": null,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "revenu mensuel non renseigné"
+  },
+  {
+   "id_client": "DEMO-0068",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 250000,
+   "duree_mois": 3,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-moussa",
+   "jours_avant": 75.507,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 6,
+    "echeances_total": 32,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 130000,
+    "charges_mensuelles": 25000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0044",
+   "ville": "Ferkessédougou",
+   "zone": "rurale",
+   "montant": 350000,
+   "duree_mois": 9,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 74.262,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 3,
+    "echeances_total": 15,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 85000,
+    "charges_mensuelles": 39000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0070",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 975000,
+   "duree_mois": 12,
+   "objet": "Restauration / maquis",
+   "agent": "agent-aya",
+   "jours_avant": 73.508,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 6,
+    "echeances_total": 16,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 330000,
+    "charges_mensuelles": 163000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0066",
+   "ville": "Méagui",
+   "zone": "rurale",
+   "montant": 475000,
+   "duree_mois": 9,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-aya",
+   "jours_avant": 73.173,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 3,
+    "echeances_total": 24,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 130000,
+    "charges_mensuelles": 89000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0095",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 650000,
+   "duree_mois": 9,
+   "objet": "Couture / coiffure",
+   "agent": "agent-moussa",
+   "jours_avant": 73.006,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 13,
+    "mois_avec_epargne": 9,
+    "echeances_total": 24,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 175000,
+    "charges_mensuelles": 116000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0104",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 250000,
+   "duree_mois": 3,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 72.415,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 6,
+    "echeances_total": 7,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 140000,
+    "charges_mensuelles": 22000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0081",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 300000,
+   "duree_mois": 24,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 72.315,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 8,
+    "mois_avec_epargne": 4,
+    "echeances_total": 29,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 80000,
+    "charges_mensuelles": 45000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0058",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1300000,
+   "duree_mois": 12,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-moussa",
+   "jours_avant": 72.264,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 6,
+    "echeances_total": 23,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 240000,
+    "charges_mensuelles": 200000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0003",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 525000,
+   "duree_mois": 6,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-koffi",
+   "jours_avant": 71.282,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 4,
+    "echeances_total": 15,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 105000,
+    "charges_mensuelles": 20000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0026",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1075000,
+   "duree_mois": 12,
+   "objet": "Restauration / maquis",
+   "agent": "agent-aya",
+   "jours_avant": 71.002,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 1,
+    "echeances_total": 23,
+    "echeances_en_retard": 11,
+    "revenu_mensuel": 200000,
+    "charges_mensuelles": 208000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0039",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 350000,
+   "duree_mois": 12,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-koffi",
+   "jours_avant": 66.34,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 2,
+    "echeances_total": 34,
+    "echeances_en_retard": 15,
+    "revenu_mensuel": 85000,
+    "charges_mensuelles": 63000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0046",
+   "ville": "Issia",
+   "zone": "rurale",
+   "montant": 125000,
+   "duree_mois": 3,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 66.134,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 8,
+    "mois_avec_epargne": 7,
+    "echeances_total": 25,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 45000,
+    "charges_mensuelles": 35000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0065",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1750000,
+   "duree_mois": 9,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 64.763,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 3,
+    "echeances_total": 27,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 305000,
+    "charges_mensuelles": 152000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0114",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1325000,
+   "duree_mois": 6,
+   "objet": "Couture / coiffure",
+   "agent": "agent-moussa",
+   "jours_avant": 64.392,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 2,
+    "mois_avec_epargne": 1,
+    "echeances_total": 24,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 280000,
+    "charges_mensuelles": 224000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0103",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 275000,
+   "duree_mois": 6,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 63.186,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 10,
+    "echeances_total": 23,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 85000,
+    "charges_mensuelles": 58000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0002",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 500000,
+   "duree_mois": 12,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-moussa",
+   "jours_avant": 62.158,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 9,
+    "echeances_total": 34,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 160000,
+    "charges_mensuelles": 73000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0108",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 550000,
+   "duree_mois": 12,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 60.399,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 11,
+    "echeances_total": 21,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 140000,
+    "charges_mensuelles": 46000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0064",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 575000,
+   "duree_mois": 6,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-koffi",
+   "jours_avant": 59.751,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 3,
+    "echeances_total": 33,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 130000,
+    "charges_mensuelles": 105000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0021",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "montant": 425000,
+   "duree_mois": 12,
+   "objet": "Restauration / maquis",
+   "agent": "agent-koffi",
+   "jours_avant": 58.036,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 8,
+    "echeances_total": 6,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 235000,
+    "charges_mensuelles": 60000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0113",
+   "ville": "Man",
+   "zone": "urbaine",
+   "montant": 550000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 57.663,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 7,
+    "echeances_total": 28,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 165000,
+    "charges_mensuelles": 103000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0023",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "montant": 350000,
+   "duree_mois": 24,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-moussa",
+   "jours_avant": 57.164,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 5,
+    "echeances_total": 9,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 100000,
+    "charges_mensuelles": 49000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0098",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 575000,
+   "duree_mois": 12,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-moussa",
+   "jours_avant": 57.061,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 17,
+    "mois_avec_epargne": 11,
+    "echeances_total": 21,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 175000,
+    "charges_mensuelles": 67000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0035",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 925000,
+   "duree_mois": 12,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-moussa",
+   "jours_avant": 55.703,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 11,
+    "echeances_total": 14,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 180000,
+    "charges_mensuelles": 109000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0116",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 875000,
+   "duree_mois": 18,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 55.402,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 8,
+    "echeances_total": 36,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 195000,
+    "charges_mensuelles": 60000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0118",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 625000,
+   "duree_mois": 9,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-aya",
+   "jours_avant": 55.06,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 8,
+    "echeances_total": 8,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 115000,
+    "charges_mensuelles": 67000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0043",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "montant": 275000,
+   "duree_mois": 6,
+   "objet": "Restauration / maquis",
+   "agent": "agent-moussa",
+   "jours_avant": 53.745,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 4,
+    "echeances_total": 3,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 75000,
+    "charges_mensuelles": 42000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0110",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 1025000,
+   "duree_mois": 12,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-moussa",
+   "jours_avant": 52.617,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 18,
+    "mois_avec_epargne": 17,
+    "echeances_total": 6,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 175000,
+    "charges_mensuelles": 71000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0059",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 400000,
+   "duree_mois": 6,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-moussa",
+   "jours_avant": 50.431,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 7,
+    "echeances_total": 30,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 85000,
+    "charges_mensuelles": 26000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0029",
+   "ville": "Issia",
+   "zone": "rurale",
+   "montant": 250000,
+   "duree_mois": 9,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-aya",
+   "jours_avant": 49.16,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 7,
+    "echeances_total": 25,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 50000,
+    "charges_mensuelles": 32000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0017",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 475000,
+   "duree_mois": 6,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-aya",
+   "jours_avant": 47.08,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 4,
+    "echeances_total": 5,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 145000,
+    "charges_mensuelles": 37000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0022",
+   "ville": "Yamoussoukro",
+   "zone": "urbaine",
+   "montant": 300000,
+   "duree_mois": 12,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-moussa",
+   "jours_avant": 46.171,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 6,
+    "echeances_total": 34,
+    "echeances_en_retard": 11,
+    "revenu_mensuel": 110000,
+    "charges_mensuelles": 93000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0061",
+   "ville": "Korhogo",
+   "zone": "urbaine",
+   "montant": 300000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 45.706,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 6,
+    "echeances_total": 16,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 180000,
+    "charges_mensuelles": 128000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0038",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 550000,
+   "duree_mois": 9,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-koffi",
+   "jours_avant": 42.951,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 2,
+    "echeances_total": 6,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 125000,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "incohérence : retards supérieurs aux échéances"
+  },
+  {
+   "id_client": "DEMO-0101",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 400000,
+   "duree_mois": 24,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 40.306,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 3,
+    "echeances_total": 7,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 175000,
+    "charges_mensuelles": 42000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0050",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 425000,
+   "duree_mois": 18,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 39.474,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 15,
+    "mois_avec_epargne": 1,
+    "echeances_total": 24,
+    "echeances_en_retard": 10,
+    "revenu_mensuel": 110000,
+    "charges_mensuelles": 115000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0067",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 600000,
+   "duree_mois": 18,
+   "objet": "Couture / coiffure",
+   "agent": "agent-aya",
+   "jours_avant": 38.663,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 22,
+    "mois_avec_epargne": 15,
+    "echeances_total": 3,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 250000,
+    "charges_mensuelles": 62000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0060",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 775000,
+   "duree_mois": 6,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-aya",
+   "jours_avant": 37.576,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 10,
+    "echeances_total": 3,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 155000,
+    "charges_mensuelles": 44000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0112",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 125000,
+   "duree_mois": 18,
+   "objet": "Restauration / maquis",
+   "agent": "agent-moussa",
+   "jours_avant": 37.506,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 15,
+    "mois_avec_epargne": 15,
+    "echeances_total": 17,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 45000,
+    "charges_mensuelles": 22000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0057",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 550000,
+   "duree_mois": 12,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-koffi",
+   "jours_avant": 34.283,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 1,
+    "echeances_total": 3,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 115000,
+    "charges_mensuelles": 109000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0093",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "montant": 300000,
+   "duree_mois": 12,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-moussa",
+   "jours_avant": 33.825,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 2,
+    "mois_avec_epargne": 1,
+    "echeances_total": 28,
+    "echeances_en_retard": 8,
+    "revenu_mensuel": 65000,
+    "charges_mensuelles": 54000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0049",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 1075000,
+   "duree_mois": 3,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-aya",
+   "jours_avant": 33.57,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 16,
+    "mois_avec_epargne": 15,
+    "echeances_total": 25,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 220000,
+    "charges_mensuelles": 100000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0018",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "montant": 125000,
+   "duree_mois": 6,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-aya",
+   "jours_avant": 33.095,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 5,
+    "echeances_total": 28,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 55000,
+    "charges_mensuelles": 10000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0033",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "montant": 500000,
+   "duree_mois": 6,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-koffi",
+   "jours_avant": 32.255,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 8,
+    "mois_avec_epargne": 7,
+    "echeances_total": 34,
+    "echeances_en_retard": 10,
+    "revenu_mensuel": 135000,
+    "charges_mensuelles": 93000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0107",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "montant": 775000,
+   "duree_mois": 9,
+   "objet": "Restauration / maquis",
+   "agent": "agent-aya",
+   "jours_avant": 32.098,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 5,
+    "echeances_total": 12,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 300000,
+    "charges_mensuelles": 212000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0032",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 1300000,
+   "duree_mois": 6,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-moussa",
+   "jours_avant": 29.423,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 13,
+    "echeances_total": 10,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 265000,
+    "charges_mensuelles": 213000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0005",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 350000,
+   "duree_mois": 6,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-aya",
+   "jours_avant": 29.014,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 4,
+    "echeances_total": 34,
+    "echeances_en_retard": 17,
+    "revenu_mensuel": 125000,
+    "charges_mensuelles": 149000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0015",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 650000,
+   "duree_mois": 12,
+   "objet": "Restauration / maquis",
+   "agent": "agent-koffi",
+   "jours_avant": 28.648,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 2,
+    "mois_avec_epargne": 2,
+    "echeances_total": 24,
+    "echeances_en_retard": 10,
+    "revenu_mensuel": 265000,
+    "charges_mensuelles": 266000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0047",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 1300000,
+   "duree_mois": 9,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-moussa",
+   "jours_avant": 27.504,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 18,
+    "mois_avec_epargne": 11,
+    "echeances_total": 27,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 290000,
+    "charges_mensuelles": 171000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0115",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 425000,
+   "duree_mois": 12,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-aya",
+   "jours_avant": 25.873,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 22,
+    "mois_avec_epargne": 16,
+    "echeances_total": 24,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 90000,
+    "charges_mensuelles": 43000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0052",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 1100000,
+   "duree_mois": 12,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-aya",
+   "jours_avant": 24.928,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 4,
+    "echeances_total": 23,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 185000,
+    "charges_mensuelles": 52000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0027",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 425000,
+   "duree_mois": 6,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-moussa",
+   "jours_avant": 24.805,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 8,
+    "echeances_total": 20,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 75000,
+    "charges_mensuelles": 35000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0058",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 750000,
+   "duree_mois": 24,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-koffi",
+   "jours_avant": 21.559,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 14,
+    "mois_avec_epargne": 7,
+    "echeances_total": 34,
+    "echeances_en_retard": 11,
+    "revenu_mensuel": 140000,
+    "charges_mensuelles": 81000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0091",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 300000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 20.891,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 2,
+    "echeances_total": 0,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 170000,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "premier crédit, pas d'historique de remboursement"
+  },
+  {
+   "id_client": "DEMO-0009",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "montant": 375000,
+   "duree_mois": 3,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-moussa",
+   "jours_avant": 20.718,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 4,
+    "echeances_total": 12,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": null,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "revenu mensuel non renseigné"
+  },
+  {
+   "id_client": "DEMO-0090",
+   "ville": "Man",
+   "zone": "urbaine",
+   "montant": 800000,
+   "duree_mois": 24,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 19.062,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 4,
+    "mois_avec_epargne": 2,
+    "echeances_total": 36,
+    "echeances_en_retard": 17,
+    "revenu_mensuel": 135000,
+    "charges_mensuelles": 106000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0095",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 550000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 18.076,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 4,
+    "echeances_total": 31,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 250000,
+    "charges_mensuelles": 140000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0001",
+   "ville": "Korhogo",
+   "zone": "urbaine",
+   "montant": 1950000,
+   "duree_mois": 9,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 17.519,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 1,
+    "echeances_total": 7,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 450000,
+    "charges_mensuelles": 508000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0076",
+   "ville": "Méagui",
+   "zone": "rurale",
+   "montant": 225000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 17.16,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 22,
+    "mois_avec_epargne": 20,
+    "echeances_total": 26,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 55000,
+    "charges_mensuelles": 16000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0105",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 300000,
+   "duree_mois": 18,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-aya",
+   "jours_avant": 15.154,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 8,
+    "echeances_total": 34,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 105000,
+    "charges_mensuelles": 50000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0083",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 225000,
+   "duree_mois": 18,
+   "objet": "Restauration / maquis",
+   "agent": "agent-aya",
+   "jours_avant": 15.14,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 3,
+    "echeances_total": 13,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 45000,
+    "charges_mensuelles": 32000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0069",
+   "ville": "Daloa",
+   "zone": "urbaine",
+   "montant": 400000,
+   "duree_mois": 3,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 13.464,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 5,
+    "echeances_total": 23,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 85000,
+    "charges_mensuelles": 27000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0104",
+   "ville": "Bouaké",
+   "zone": "urbaine",
+   "montant": 300000,
+   "duree_mois": 3,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-koffi",
+   "jours_avant": 13.307,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 8,
+    "mois_avec_epargne": 6,
+    "echeances_total": 34,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 120000,
+    "charges_mensuelles": 42000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0081",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 350000,
+   "duree_mois": 12,
+   "objet": "Transformation (attiéké, savon)",
+   "agent": "agent-aya",
+   "jours_avant": 12.422,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 4,
+    "mois_avec_epargne": 2,
+    "echeances_total": 25,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 125000,
+    "charges_mensuelles": 77000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0039",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 400000,
+   "duree_mois": 12,
+   "objet": "Transport (moto-taxi, wôrô-wôrô)",
+   "agent": "agent-koffi",
+   "jours_avant": 12.348,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 3,
+    "mois_avec_epargne": 2,
+    "echeances_total": 11,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 165000,
+    "charges_mensuelles": 180000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0026",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 500000,
+   "duree_mois": 9,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 11.464,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 4,
+    "echeances_total": 12,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 105000,
+    "charges_mensuelles": 97000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0073",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 300000,
+   "duree_mois": 18,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-moussa",
+   "jours_avant": 11.244,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 9,
+    "echeances_total": 19,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 160000,
+    "charges_mensuelles": 80000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0019",
+   "ville": "Ferkessédougou",
+   "zone": "rurale",
+   "montant": 400000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 11.208,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 9,
+    "echeances_total": 31,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 120000,
+    "charges_mensuelles": 24000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0066",
+   "ville": "Méagui",
+   "zone": "rurale",
+   "montant": 700000,
+   "duree_mois": 6,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-koffi",
+   "jours_avant": 10.802,
+   "donnees_brutes": {
+    "mois_observes": 18,
+    "mois_avec_entrees": 12,
+    "mois_avec_epargne": 5,
+    "echeances_total": 25,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 130000,
+    "charges_mensuelles": 107000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0065",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 2325000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-koffi",
+   "jours_avant": 10.567,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 8,
+    "mois_avec_epargne": 5,
+    "echeances_total": 19,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 450000,
+    "charges_mensuelles": 352000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0077",
+   "ville": "Duékoué",
+   "zone": "rurale",
+   "montant": 350000,
+   "duree_mois": 12,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 9.531,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 9,
+    "echeances_total": 3,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 95000,
+    "charges_mensuelles": 33000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0100",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 225000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 6.564,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 19,
+    "mois_avec_epargne": 11,
+    "echeances_total": 8,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 70000,
+    "charges_mensuelles": 56000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0044",
+   "ville": "Ferkessédougou",
+   "zone": "rurale",
+   "montant": 200000,
+   "duree_mois": 12,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-moussa",
+   "jours_avant": 4.876,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 18,
+    "mois_avec_epargne": 11,
+    "echeances_total": 7,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 75000,
+    "charges_mensuelles": 37000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0053",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 650000,
+   "duree_mois": 18,
+   "objet": "Restauration / maquis",
+   "agent": "agent-aya",
+   "jours_avant": 4.68,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 4,
+    "echeances_total": 8,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 190000,
+    "charges_mensuelles": 92000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0114",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 825000,
+   "duree_mois": 6,
+   "objet": "Couture / coiffure",
+   "agent": "agent-aya",
+   "jours_avant": 3.172,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 2,
+    "mois_avec_epargne": 1,
+    "echeances_total": 18,
+    "echeances_en_retard": 6,
+    "revenu_mensuel": 215000,
+    "charges_mensuelles": 233000
+   },
+   "profil": "risque",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0023",
+   "ville": "Gagnoa",
+   "zone": "urbaine",
+   "montant": 375000,
+   "duree_mois": 12,
+   "objet": "Restauration / maquis",
+   "agent": "agent-moussa",
+   "jours_avant": 2.726,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 6,
+    "mois_avec_epargne": 4,
+    "echeances_total": 23,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 150000,
+    "charges_mensuelles": 89000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0035",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 425000,
+   "duree_mois": 18,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-moussa",
+   "jours_avant": 2.65,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 5,
+    "mois_avec_epargne": 3,
+    "echeances_total": 18,
+    "echeances_en_retard": 4,
+    "revenu_mensuel": 80000,
+    "charges_mensuelles": 60000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0043",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "montant": 425000,
+   "duree_mois": 3,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-moussa",
+   "jours_avant": 1.21,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 9,
+    "mois_avec_epargne": 7,
+    "echeances_total": 32,
+    "echeances_en_retard": 5,
+    "revenu_mensuel": 85000,
+    "charges_mensuelles": 46000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0036",
+   "ville": "Katiola",
+   "zone": "rurale",
+   "montant": 400000,
+   "duree_mois": 12,
+   "objet": "Couture / coiffure",
+   "agent": "agent-aya",
+   "jours_avant": 0.149,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 23,
+    "mois_avec_epargne": 15,
+    "echeances_total": 30,
+    "echeances_en_retard": 3,
+    "revenu_mensuel": 85000,
+    "charges_mensuelles": 20000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0002",
+   "ville": "Soubré",
+   "zone": "rurale",
+   "montant": 550000,
+   "duree_mois": 18,
+   "objet": "Élevage (volaille, porcs)",
+   "agent": "agent-koffi",
+   "jours_avant": 0.05,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 10,
+    "mois_avec_epargne": 9,
+    "echeances_total": 12,
+    "echeances_en_retard": 1,
+    "revenu_mensuel": 115000,
+    "charges_mensuelles": 45000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0028",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 800000,
+   "duree_mois": 6,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-moussa",
+   "jours_avant": 0.05,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 11,
+    "mois_avec_epargne": 4,
+    "echeances_total": 0,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 140000,
+    "charges_mensuelles": 30000
+   },
+   "profil": "atypique",
+   "examen_manuel_attendu": "premier crédit, pas d'historique de remboursement"
+  },
+  {
+   "id_client": "DEMO-0029",
+   "ville": "Issia",
+   "zone": "rurale",
+   "montant": 250000,
+   "duree_mois": 9,
+   "objet": "Agriculture vivrière",
+   "agent": "agent-koffi",
+   "jours_avant": 0.05,
+   "donnees_brutes": {
+    "mois_observes": 12,
+    "mois_avec_entrees": 8,
+    "mois_avec_epargne": 7,
+    "echeances_total": 3,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 50000,
+    "charges_mensuelles": 35000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0046",
+   "ville": "Issia",
+   "zone": "rurale",
+   "montant": 175000,
+   "duree_mois": 3,
+   "objet": "Campagne cacao / anacarde",
+   "agent": "agent-moussa",
+   "jours_avant": 0.05,
+   "donnees_brutes": {
+    "mois_observes": 9,
+    "mois_avec_entrees": 7,
+    "mois_avec_epargne": 4,
+    "echeances_total": 10,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 100000,
+    "charges_mensuelles": 69000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0064",
+   "ville": "Abidjan",
+   "zone": "urbaine",
+   "montant": 475000,
+   "duree_mois": 12,
+   "objet": "Artisanat / menuiserie",
+   "agent": "agent-aya",
+   "jours_avant": 0.05,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 15,
+    "mois_avec_epargne": 12,
+    "echeances_total": 10,
+    "echeances_en_retard": 2,
+    "revenu_mensuel": 265000,
+    "charges_mensuelles": 140000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0108",
+   "ville": "Boundiali",
+   "zone": "rurale",
+   "montant": 525000,
+   "duree_mois": 12,
+   "objet": "Restauration / maquis",
+   "agent": "agent-koffi",
+   "jours_avant": 0.05,
+   "donnees_brutes": {
+    "mois_observes": 24,
+    "mois_avec_entrees": 18,
+    "mois_avec_epargne": 17,
+    "echeances_total": 5,
+    "echeances_en_retard": 0,
+    "revenu_mensuel": 90000,
+    "charges_mensuelles": 16000
+   },
+   "profil": "bon",
+   "examen_manuel_attendu": null
+  },
+  {
+   "id_client": "DEMO-0118",
+   "ville": "Divo",
+   "zone": "rurale",
+   "montant": 300000,
+   "duree_mois": 24,
+   "objet": "Commerce de détail (boutique, marché)",
+   "agent": "agent-aya",
+   "jours_avant": 0.05,
+   "donnees_brutes": {
+    "mois_observes": 6,
+    "mois_avec_entrees": 4,
+    "mois_avec_epargne": 3,
+    "echeances_total": 26,
+    "echeances_en_retard": 7,
+    "revenu_mensuel": 90000,
+    "charges_mensuelles": 43000
+   },
+   "profil": "moyen",
+   "examen_manuel_attendu": null
+  }
+ ]
+}
