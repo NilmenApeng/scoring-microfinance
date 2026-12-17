@@ -13,25 +13,28 @@ st.set_page_config(page_title="Scoring crédit microfinance", page_icon="📊", 
 
 
 def page_connexion() -> None:
-    st.title("Scoring de crédit")
-    st.caption("Outil d'aide à la décision : prototype académique sur données simulées.")
-    liste, demo = comptes(lire_secrets())
-    if demo:
-        st.info(
-            "**Mode démo** : aucun compte n'est configuré dans les secrets. Comptes disponibles : "
-            "`demo-agent`, `demo-comite`, `demo-admin` (mot de passe `demo`)."
-        )
-    with st.form("connexion"):
-        identifiant = st.text_input("Identifiant")
-        mdp = st.text_input("Mot de passe", type="password")
-        if st.form_submit_button("Se connecter", type="primary"):
-            u = verifier(identifiant.strip(), mdp, liste)
-            if u:
-                st.session_state["utilisateur"] = u
-                journaliser(depot(), u, "connexion")
-                st.rerun()
-            else:
-                st.error("Identifiant ou mot de passe incorrect.")
+    # Colonne centrale d'environ un tiers de la largeur : formulaire compact.
+    _, centre, _ = st.columns([1, 1, 1])
+    with centre:
+        st.title("Scoring de crédit")
+        st.caption("Outil d'aide à la décision : prototype académique sur données simulées.")
+        liste, demo = comptes(lire_secrets())
+        if demo:
+            st.info(
+                "**Mode démo** : aucun compte n'est configuré dans les secrets. Comptes disponibles : "
+                "`demo-agent`, `demo-comite`, `demo-admin` (mot de passe `demo`)."
+            )
+        with st.form("connexion"):
+            identifiant = st.text_input("Identifiant")
+            mdp = st.text_input("Mot de passe", type="password")
+            if st.form_submit_button("Se connecter", type="primary"):
+                u = verifier(identifiant.strip(), mdp, liste)
+                if u:
+                    st.session_state["utilisateur"] = u
+                    journaliser(depot(), u, "connexion")
+                    st.rerun()
+                else:
+                    st.error("Identifiant ou mot de passe incorrect.")
 
 
 if "utilisateur" not in st.session_state:
