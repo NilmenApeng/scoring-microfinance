@@ -3,20 +3,41 @@
 Lancer en local :  streamlit run app.py
 """
 
+import base64
+from pathlib import Path
+
 import streamlit as st
 
 from scoring.auth import ROLES, comptes, verifier
 from vues.commun import depot, lire_secrets, modele
 from scoring.service import journaliser
 
-st.set_page_config(page_title="Scoring crédit microfinance", page_icon="📊", layout="wide")
+LOGO = Path(__file__).parent / "assets" / "logo.svg"
+LOGO_B64 = base64.b64encode(LOGO.read_bytes()).decode()
+
+st.set_page_config(page_title="Scoring crédit microfinance", page_icon=str(LOGO), layout="wide")
+st.logo(str(LOGO), size="large")
+# En-tête de page teinté d'un bleu doux, assorti à la couleur principale du thème.
+st.html(
+    """<style>
+    header[data-testid="stHeader"] {
+        background-color: #eaf1fb;
+        border-bottom: 1px solid #d6e2f3;
+    }
+    </style>"""
+)
 
 
 def page_connexion() -> None:
     # Colonne centrale d'environ un tiers de la largeur : formulaire compact.
     _, centre, _ = st.columns([1, 1, 1])
     with centre:
-        st.title("Scoring de crédit")
+        st.markdown(
+            f'<h1 style="display:flex;align-items:center;gap:0.6rem;">'
+            f'<img src="data:image/svg+xml;base64,{LOGO_B64}" alt="" style="height:2.6rem;">'
+            "Scoring de crédit</h1>",
+            unsafe_allow_html=True,
+        )
         st.caption("Outil d'aide à la décision : prototype académique sur données simulées.")
         liste, demo = comptes(lire_secrets())
         if demo:
